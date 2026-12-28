@@ -1,52 +1,52 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "scale_note": "Scale 0-100. 69 = the critical stupidity line. The higher, the more Idiocracy.",
   "world": {
     "score": 65,
     "trend": 0,
     "label": {
       "en": "Still under the 69 line. Enjoy it while it lasts.",
-      "fr": "Toujours sous la ligne des 69. Profitez-en tant que ça dure.",
+      "fr": "Toujours sous la barre des 69. Profitez-en tant que ça dure.",
       "es": "Aún por debajo de la línea de los 69. Disfrútalo mientras puedas.",
-      "de": "Noch unter der 69er-Linie. Genieß es, solange es hält."
+      "de": "Immer noch unter der 69er-Linie. Genießt es, solange es noch geht."
     },
     "headline": {
-      "en": "Today's champion: Russia. Russia wages winter war on NATO airspace while West debates helping Ukraine fight back.",
-      "fr": "Champion du jour : la Russie. La Russie mène une guerre hivernale dans l'espace aérien de l'OTAN tandis que l'Occident débat pour savoir s'il faut aider l'Ukraine à riposter.",
-      "es": "Campeón del día: Rusia. Rusia libra una guerra invernal en el espacio aéreo de la OTAN mientras Occidente delibera sobre ayudar a Ucrania a contraatacar.",
-      "de": "Heutiger Champion: Russland. Russland führt Winterkrieg im NATO-Luftraum, während der Westen debattiert, ob er die Ukraine unterstützen soll."
+      "en": "Today's champion: Russia. Putin hosts Slovakia's Fico; Russia courts EU fracture while war grinds on.",
+      "fr": "Champion du jour : Russia. Putin reçoit Fico de Slovakia ; Russia courtise la fracture de l'UE tandis que la guerre s'éternise.",
+      "es": "Campeón de hoy: Russia. Putin recibe a Fico de Slovakia; Russia corteja la fractura de la UE mientras la guerra se eterniza.",
+      "de": "Heute Sieger: Russia. Putin empfängt Ficco aus Slovakia; Russia buhlt um die Spaltung der EU, während der Krieg sich hinzieht."
     }
   },
   "spotlight": {
     "country": "Russia",
     "flag": "🇷🇺",
     "headline": {
-      "en": "Russia wages winter war on NATO airspace while West debates helping Ukraine fight back.",
-      "fr": "La Russie mène une guerre hivernale dans l'espace aérien de l'OTAN tandis que l'Occident débat pour savoir s'il faut aider l'Ukraine à riposter.",
-      "es": "Rusia libra una guerra invernal en el espacio aéreo de la OTAN mientras Occidente delibera sobre ayudar a Ucrania a contraatacar.",
-      "de": "Russland führt Winterkrieg im NATO-Luftraum, während der Westen debattiert, ob er die Ukraine unterstützen soll."
+      "en": "Putin hosts Slovakia's Fico; Russia courts EU fracture while war grinds on.",
+      "fr": "Putin reçoit Fico de Slovakia ; Russia courtise la fracture de l'UE tandis que la guerre s'éternise.",
+      "es": "Putin recibe a Fico de Slovakia; Russia corteja la fractura de la UE mientras la guerra se eterniza.",
+      "de": "Putin empfängt Fico aus Slovakia; Russia buhlt um die Spaltung der EU, während der Krieg sich hinzieht."
     },
     "why": {
-      "en": "Moscow probes European defenses with impunity; the West's paralysis, not Russia's, is the story.",
-      "fr": "Moscou teste les défenses européennes en toute impunité ; la paralysie de l'Occident, pas celle de la Russie, voilà la vraie histoire.",
-      "es": "Moscú sondea las defensas europeas sin castigo; la parálisis de Occidente, no la de Rusia, es la verdadera noticia.",
-      "de": "Moskau testet europäische Verteidigungsanlagen ungestraft; Lähmung des Westens, nicht Russlands, das ist die Geschichte."
+      "en": "Spectacle diplomacy replacing military strategy, Moscow bet on dividing the West rather than winning in Ukraine.",
+      "fr": "La diplomatie de spectacle remplace la stratégie militaire, Moscow a parié sur la division de l'Occident plutôt que sur la victoire en Ukraine.",
+      "es": "La diplomacia de circo reemplaza la estrategia militar, Moscow apostó por dividir Occidente en lugar de ganar en Ukraine.",
+      "de": "Schau-Diplomatie statt Militärstrategie, Moscow setzte auf die Zersplitterung des Westens statt auf einen Sieg in Ukraine."
     },
     "score": 99,
-    "date": "Dec 24, 2026"
+    "date": "Dec 26, 2026"
   },
   "continents": [
     {
       "name": "North America",
       "emoji": "🌎",
       "score": 64,
-      "trend": 1
+      "trend": 0
     },
     {
       "name": "Europe",
       "emoji": "🌍",
-      "score": 65,
-      "trend": 0
+      "score": 64,
+      "trend": -1
     },
     {
       "name": "Asia",
@@ -70,7 +70,7 @@
       "name": "Oceania",
       "emoji": "🌏",
       "score": 47,
-      "trend": 1
+      "trend": 0
     }
   ],
   "countries": [
@@ -80,105 +80,105 @@
       "flag": "🇺🇸",
       "continent": "North America",
       "score": 87,
-      "trend": 1,
+      "trend": 0,
       "gdp_adjusted": 83,
       "headline": {
-        "en": "Trump signs farm bill boosting ethanol while courts dismantle his tariffs.",
-        "fr": "Trump signe une loi agricole boostant l'éthanol tandis que les tribunaux démantèlent ses tarifs.",
-        "es": "Trump firma proyecto agrícola impulsando etanol mientras tribunales desmantelan sus aranceles.",
-        "de": "Trump unterzeichnet Agrargesetz zur Steigerung von Ethanol, während Gerichte seine Zölle demontieren."
+        "en": "Trump flip-flops on AI chip bill while signing farm law: spectacle over strategy.",
+        "fr": "Trump change d'avis sur le projet de loi concernant les puces IA en signant la loi agricole : du spectacle plutôt que de la stratégie.",
+        "es": "Trump cambia de opinión sobre el proyecto de ley de chips de IA mientras firma la ley agrícola: espectáculo antes que estrategia.",
+        "de": "Trump laviert bei AI-Chip-Gesetz während der Unterzeichnung des Agrargesetzes herum: Spektakel statt Strategie."
       },
       "why": {
-        "en": "Agricultural subsidy theater meets trade policy chaos: short-term rural appeasement and long-term economic self-sabotage, with a side of judicial restraint.",
-        "fr": "Théâtre des subventions agricoles rencontre le chaos des politiques commerciales : apaisement rural à court terme et auto-sabotage économique à long terme, avec un soupçon de retenue judiciaire.",
-        "es": "Teatro de subsidios agrícolas se encuentra con caos de política comercial: apaciguamiento rural a corto plazo y autosabotaje económico a largo plazo, con un toque de contención judicial.",
-        "de": "Agrarsubventionstheater trifft Handelspolit-Chaos: kurzfristige ländliche Besänftigung und langfristiges ökonomisches Selbstsabotage, mit einem Hauch richterlicher Zurückhaltung."
+        "en": "Three days of contradictory posturing (veto/no veto/sign/won't sign) on critical tech policy, then quiet farm bill signing, chaos masquerading as dealmaking.",
+        "fr": "Trois jours de postures contradictoires (véto/pas de véto/signature/refus de signer) sur une politique technologique critique, puis signature discrète du projet de loi agricole, du chaos déguisé en négociation.",
+        "es": "Tres días de posturas contradictorias (veto/sin veto/firma/no firmará) sobre política tecnológica crítica, luego firma silenciosa del proyecto de ley agrícola, caos disfrazado de negociación.",
+        "de": "Drei Tage widersprüchlicher Positionen (Veto/kein Veto/Unterschrift/weigert sich zu unterzeichnen) zur kritischen Technologiepolitik, dann stille Unterzeichnung des Agrargesetzes, Chaos, das sich als Dealmaking verkleidet."
       },
       "articles": [
         {
           "title": {
-            "en": "WATCH: Trump signs 5-year farm bill to expand ethanol in gasoline and delay SNAP changes",
-            "fr": "REGARDEZ : Trump signe une loi agricole de 5 ans pour étendre l'éthanol dans l'essence et repousser les changements SNAP",
-            "es": "MIRA: Trump firma proyecto agrícola de 5 años para expandir etanol en gasolina y retrasar cambios en SNAP",
-            "de": "SCHAU: Trump unterzeichnet 5-Jahres-Agrargesetz zur Ausweitung von Ethanol in Benzin und Verzögerung von SNAP-Änderungen"
+            "en": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+            "fr": "Trump affirme qu'il ne signera pas le projet de loi imposant des restrictions strictes sur les exportations de puces IA",
+            "es": "Trump dice que no firmará el proyecto de ley que impone límites estrictos a las exportaciones de chips de IA",
+            "de": "Trump sagt, er wird das Gesetz nicht unterzeichnen, das strenge Grenzen für AI-Chip-Exporte setzt"
           },
-          "source": "PBS",
-          "date": "Dec 23, 2026",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNHg2VWpaTWlDbGlvQlc1ZU8xcUJLc05iX2M2SEN0N2Z4QzhWTzN6TTlrYzZGYVFYbC1FMTgzLTFnSVNlaWRpS0ViT05kQ2RscGNkdC1uZHFZalBzQldmQmRvMThLMVlCbTIyZ2I1VWF6VFJFdGJQQk9Ed0NVNDdrQ0QxVlgzeDBSZWVLUHFzNnBmRnhjRkFfdGtGSQ?oc=5",
-          "axis": "SCI",
-          "impact": 2,
+          "source": "BBC",
+          "date": "Dec 28, 2026",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWUzdCd2ZGSlhhOUhpOFB2ZGNTWnlEWmwtalZUcEdVU0xlb0xoT2NFcVR1Uy1wUEZuUHBVX1lldDFvdUFtbl9LX01SRUtHWnItVXhmNEV3Qnhjd2s?oc=5",
+          "axis": "SPECTACLE",
+          "impact": 3,
           "note": {
-            "en": "Ethanol mandate expansion ignores decades of evidence that corn ethanol is net-negative for emissions and food security.",
-            "fr": "L'expansion du mandat d'éthanol ignore des décennies de preuves que l'éthanol de maïs est négatif net pour les émissions et la sécurité alimentaire.",
-            "es": "La expansión del mandato de etanol ignora décadas de pruebas de que el etanol de maíz es negativo neto para las emisiones y la seguridad alimentaria.",
-            "de": "Die Ausweitung des Ethanol-Mandats ignoriert Jahrzehnte von Belegen, dass Maisethanol für Emissionen und Lebensmittelsicherheit netto-negativ ist."
+            "en": "Trump announces he won't sign AI chip export controls, then walks it back twice in 72 hours, governing by daily headline instead of policy.",
+            "fr": "Trump annonce qu'il ne signera pas les contrôles d'exportation de puces IA, puis fait marche arrière deux fois en 72 heures, gouverner au gré des titres quotidiens plutôt que par la politique.",
+            "es": "Trump anuncia que no firmará controles de exportación de chips de IA, luego se retracta dos veces en 72 horas, gobernar según titulares diarios en lugar de política.",
+            "de": "Trump kündigt an, die Kontrollen des AI-Chip-Exports nicht zu unterzeichnen, zieht es dann zweimal in 72 Stunden zurück, nach Tagesschlagzeilen regieren statt nach Politik."
           }
         },
         {
           "title": {
-            "en": "Supreme Court invalidates most of Trump's tariffs",
-            "fr": "La Cour suprême invalide la plupart des tarifs de Trump",
-            "es": "Corte Suprema invalida la mayoría de los aranceles de Trump",
-            "de": "Oberster Gerichtshof hebt die meisten Zölle Trumps auf"
+            "en": "President Trump Signs the 2026 Farm Bill Into Law",
+            "fr": "Le Président Trump signe la Loi agricole 2026",
+            "es": "El Presidente Trump Firma la Ley Agrícola 2026",
+            "de": "Präsident Trump unterzeichnet das Agrargesetz 2026"
           },
-          "source": "ABC News - Breaking News, Latest News and Videos",
-          "date": "Dec 25, 2026",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTTZyamI3Uks3N20wbnpWemxhQTh5NG9UODJyVHFXUE5KTGFmMWlYSVZpUW9Eb2JnUmFjU1RJMWYzOW5pX0l3UXlPdWpaaEJqOUNmU1pQa2dNQUtvUjhwQVdweno2bU9kbTVNams1SmhqY1FrZklQU3BTTnF1S0VJd2RMNTZ1VmJVamt0SUdYem9JZ9IBlwFBVV95cUxNa0dWUktjN181VDcyUThKWGIzLTU1VnBsdlhOb3p6NmJMWHpodDh0c2M1WHA2SHZKdTRSQmhNbUxXZW13RllnbS01cktCOWhYY19MZXJtR2w2WnVfZjBYVGRDQ2pnM2NLTGwtZnZOZGlpc3FNM3ZQSWdETHNMQzg3a3hWMTdnV25FQzkyMDlOVkoyR3l6SkZF?oc=5",
-          "axis": "CRIT",
-          "impact": -3,
-          "note": {
-            "en": "Courts standing firm against executive overreach: rule of law and checks-and-balances working as designed, rare bright spot.",
-            "fr": "Les tribunaux tenant bon contre les abus de pouvoir exécutif : l'état de droit et les poids et contrepoids fonctionnant comme prévu, rare point lumineux.",
-            "es": "Tribunales manteniéndose firmes contra abuso de poder ejecutivo: estado de derecho y frenos y contrapesos funcionando como se diseñaron, punto brillante poco frecuente.",
-            "de": "Gerichte halten gegen Exekutivmachtmissbrauch stand: Rechtsstaatlichkeit und Gewaltenteilung funktionieren wie geplant, seltener Lichtblick."
-          }
-        },
-        {
-          "title": {
-            "en": "Trump Says He Will Sign Bill to Restrict Chip Exports Despite His Reservations",
-            "fr": "Trump dit qu'il signera un projet de loi pour restreindre les exportations de puces malgré ses réserves",
-            "es": "Trump dice que firmará proyecto para restringir exportaciones de chips a pesar de sus reservas",
-            "de": "Trump sagt, er wird Gesetz zur Beschränkung von Chip-Exporten trotz Bedenken unterzeichnen"
-          },
-          "source": "The New York Times",
+          "source": "The White House (.gov)",
           "date": "Dec 24, 2026",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUUpQVXR3SWVZYy1pM2pteGFjNkROWGNETGVFalEtTF9OYThRSmktemlhdEpLM1BZZndaRmNna2Q5TzV0R180S193M3ZfYmxoOGRkRnE3ZGE1VmttVzZlNG5GWmZNZnR4Wng0Slp3cGtDcUhKU1RZaFo1Q1RMRTY2czRsUGpodw?oc=5",
-          "axis": "FUTURE",
-          "impact": 1,
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYXdmempwS01rNFRLQkk2MWx5TmFMMjR3ZzlfTTZncTdmZzJZS2NncDltU3NmWEtUMjBCQnhaTFg4ZmV0N1loMG9FdmtoTlFVNi02RW4tMkhDZWg4UVJKR0EzcWotUGFVdUhPbzF6TE9GMk5zSzU3QVdIUlRQNHo4VmZCcjJHeW5qY2ktSA?oc=5",
+          "axis": "PUBLIC",
+          "impact": -2,
           "note": {
-            "en": "Trump publicly framing chip export controls as economically harmful yet signing anyway, policy driven by soundbite, not analysis.",
-            "fr": "Trump encadrant publiquement les contrôles d'exportation de puces comme économiquement nuisibles tout en signant quand même, politique menée par slogan, pas par analyse.",
-            "es": "Trump enmarcando públicamente controles de exportación de chips como económicamente perjudiciales pero firmando de todas formas, política impulsada por eslogan, no por análisis.",
-            "de": "Trump stellt Chip-Exportkontrollen öffentlich als wirtschaftsschädlich dar und unterzeichnet trotzdem, Politik von Slogans gesteuert, nicht von Analyse."
+            "en": "Farm bill signed with bipartisan support suggests institutional process still works, though buried under chip-export theater.",
+            "fr": "Le projet de loi agricole signé avec un soutien bipartisan suggère que le processus institutionnel fonctionne encore, bien que noyé sous le spectacle des exportations de puces.",
+            "es": "El proyecto de ley agrícola firmado con apoyo bipartidista sugiere que el proceso institucional aún funciona, aunque enterrado bajo el teatro de exportación de chips.",
+            "de": "Das Agrargesetz mit überparteilicher Unterstützung unterzeichnet, deutet darauf hin, dass der institutionelle Prozess noch funktioniert, obwohl er unter dem Chip-Export-Theater begraben ist."
           }
         },
         {
           "title": {
-            "en": "Trump imposes 100 percent tariff on coal used in steelmaking",
-            "fr": "Trump impose un tarif de 100 pour cent sur le charbon utilisé dans la fabrication de l'acier",
-            "es": "Trump impone arancel del 100 por ciento al carbón usado en fabricación de acero",
-            "de": "Trump verhängt 100-prozentigen Zoll auf Kohle für die Stahlherstellung"
+            "en": "Trump announces plan to ban money transfers from US to Somalia, citing alleged welfare fraud",
+            "fr": "Trump annonce son plan d'interdire les virements d'argent des États-Unis vers la Somalie, citant une fraude présumée aux allocations",
+            "es": "Trump anuncia plan para prohibir transferencias de dinero de EE.UU. a Somalia, citando supuesto fraude de asistencia social",
+            "de": "Trump kündigt Plan an, Geldtransfers von den USA nach Somalia zu verbieten und beruft sich auf angebliche Sozialleistungsbetrug"
           },
           "source": "The Hill",
-          "date": "Dec 22, 2026",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT1FwS084MElOTzhpNW15dGVONEhOalMwWVhZRkdHdnRqMlRUUlczUXF3alozTWxJdS05UnRpZlgtME1tMDFJbW5FMzdxd280RkRMR3pXR3RJdUM3U0ZjT2ZfQ01PM3kwSE5IZ2JMQ2ozdEttd2lFYVlVZXB4OTYwWkN2WDdmQi1aeXJuSUhOOWVDNEJCSEVuM2hB0gGfAUFVX3lxTE02dm4tdWdHaEVHUXA4NktiMDUyRElXNnVlWFJBNnpWWkpWdHZuR3dGMGJwbmtkVXNVLVhEampXQWNZeU8xcXZqeWM0eWdrNjREVDdyT0wzeEJxdGVqUmRqdHpSa2NHQi13eEdOMmI4VzA1LUxVc3VOOFE1Tlg3WThCdkt6NjhpRkQ1WGNLckRmbW12ZjhudW96RnFYR0dEWQ?oc=5",
-          "axis": "PUBLIC",
+          "date": "Dec 25, 2026",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTnJUdHF5czdGVUlfTEtRTmVVa3BJZmNQNVVXb1NOTUMzbU15NW02U0FjRU5VYXRla01TeHZPbF9LTEU1UFp4LVV4T1h4SWlEQ0RxdmVaZXJoVjRQSjdoOHp1UXF2VlViNXRfeEEydmhPQzljT1U0Yl9WOW9XU3hHTThyckhMTFY1d1QweVBIRdIBlAFBVV95cUxPUzItaTEyaHI0cmFzcFJEazhETDY1aUZUYlc1ZU94dDA2SjNzRVJPVXYtUnRDa29RUkc1Szd1WUN4aUhkN2hrNExycVBYeVl3WHZQNUJLZ1lRd0xQYWhDRUF2ZGRfR3ptQ21pTFRxeEJZcndsMFMwOUdVaG5CNE5CYV93a2pvd0FSUGEtaUI4QUJLbXRi?oc=5",
+          "axis": "CRIT",
           "impact": 2,
           "note": {
-            "en": "100% coal tariff on steel is protectionism theater that will raise prices for builders and car makers: corporate winners, consumer losers.",
-            "fr": "Un tarif de 100 % sur le charbon pour l'acier est du théâtre protectionniste qui augmentera les prix pour les constructeurs et les fabricants automobiles : gagnants des entreprises, perdants des consommateurs.",
-            "es": "Arancel del 100% al carbón para acero es teatro proteccionista que subirá precios para constructores y fabricantes de autos: ganadores corporativos, perdedores consumidores.",
-            "de": "100%-Kohle-Zoll für Stahl ist Protektionismustheater, das Preise für Bauunternehmer und Autohersteller in die Höhe treibt: Corporate-Gewinner, Verbraucher-Verlierer."
+            "en": "Unsubstantiated Somalia welfare-fraud claim used to justify policy without evidence, propaganda as governance.",
+            "fr": "Une allégation non fondée de fraude aux allocations en Somalie utilisée pour justifier une politique sans preuve, de la propagande déguisée en gouvernance.",
+            "es": "Una acusación no fundamentada de fraude de asistencia en Somalia utilizada para justificar políticas sin evidencia, propaganda disfrazada de gobernanza.",
+            "de": "Unbegründete Vorwürfe von Somalias Sozialleistungsbetrug, um Politik ohne Belege zu rechtfertigen, Propaganda als Regierungsführung."
+          }
+        },
+        {
+          "title": {
+            "en": "Opinion | Trump’s tariff report card: It’s ugly",
+            "fr": "Opinion | Le bulletin de notes de Trump sur les tarifs douaniers : c'est laid",
+            "es": "Opinión | Boletín de calificaciones de Trump sobre aranceles: es feo",
+            "de": "Meinung | Trumps Zollzeugnis: Es ist hässlich"
+          },
+          "source": "The Washington Post",
+          "date": "Dec 28, 2026",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZVlCQ201a0RSS0F6QXFqc0c5OU1rM3VwYlljc0dxWjh4TDVPYzFVY3VpaFFrRjJDMFFlM2tRV0JvSjlLSU43OHRYVmhkQzBCTkFRRXMxZ08tanVwQS16Q251OGxrM3JlTUpOWmM1WmlYaXZfN1JOZVVXUzE5VkFJamxfWnllWnFMX0pHRERHM3ZnbzJ6WnFpZ09PQ3RVQXVxV1hzX3Z1M2l2cTZNQ0s3SFpzVUhTS3ExUW45UzVuSjRlNndy?oc=5",
+          "axis": "FUTURE",
+          "impact": 2,
+          "note": {
+            "en": "Trump's tariff record is objectively ugly per mainstream analysis, yet messaging remains short-term nationalist posture over economic consequence.",
+            "fr": "Le bilan tarifaire de Trump est objectivement laid selon l'analyse conventionnelle, mais la communication reste une posture nationaliste à court terme plutôt qu'une considération des conséquences économiques.",
+            "es": "El historial arancelario de Trump es objetivamente horrible según el análisis convencional, pero la mensajería sigue siendo una postura nacionalista a corto plazo sobre las consecuencias económicas.",
+            "de": "Trumps Zollbilanz ist objektiv hässlich nach Mainstream-Analyse, doch die Kommunikation bleibt nationalistische Kurzfrist-Gehabe statt ökonomischer Konsequenzen."
           }
         }
       ],
       "axes": {
         "SCI": 98,
-        "SPECTACLE": 92,
-        "PUBLIC": 80,
+        "SPECTACLE": 95,
+        "PUBLIC": 78,
         "KNOW": 84,
-        "CRIT": 77,
-        "FUTURE": 85
+        "CRIT": 79,
+        "FUTURE": 87
       }
     },
     {
@@ -190,73 +190,73 @@
       "trend": 0,
       "gdp_adjusted": 94,
       "headline": {
-        "en": "Russia wages winter war on NATO airspace while West debates helping Ukraine fight back.",
-        "fr": "La Russie fait la guerre d'hiver à l'espace aérien de l'OTAN tandis que l'Occident débat pour aider l'Ukraine à riposter.",
-        "es": "Rusia libra una guerra invernal en el espacio aéreo de la OTAN mientras Occidente debate ayudar a Ucrania a contraatacar.",
-        "de": "Russland führt Winterkrieg gegen NATO-Luftraum, während der Westen debattiert, die Ukraine zu unterstützen."
+        "en": "Putin hosts Slovakia's Fico; Russia courts EU fracture while war grinds on.",
+        "fr": "Poutine reçoit Fico de Slovaquie ; la Russie courtise la fracture européenne tandis que la guerre s'éternise.",
+        "es": "Putin recibe a Fico de Eslovaquia; Rusia busca fracturar la UE mientras la guerra se eterniza.",
+        "de": "Putin empfängt Ficos Slowakei; Russland wirbt um EU-Zerfall während der Krieg andauert."
       },
       "why": {
-        "en": "Moscow probes European defenses with impunity; the West's paralysis, not Russia's, is the story.",
-        "fr": "Moscou sonde les défenses européennes en toute impunité ; la paralysie de l'Occident, pas celle de la Russie, voilà le vrai sujet.",
-        "es": "Moscú sondea las defensas europeas con impunidad; la parálisis de Occidente, no la de Rusia, es la verdadera historia.",
-        "de": "Moskau sondiert europäische Verteidigungen ungestraft ab; die Lähmung des Westens, nicht Russlands, ist die eigentliche Story."
+        "en": "Spectacle diplomacy replacing military strategy, Moscow bet on dividing the West rather than winning in Ukraine.",
+        "fr": "La diplomatie de spectacle remplace la stratégie militaire, Moscou a parié sur la division de l'Occident plutôt que sur la victoire en Ukraine.",
+        "es": "La diplomacia de espectáculo reemplaza la estrategia militar, Moscú apostó por dividir Occidente en lugar de ganar en Ucrania.",
+        "de": "Spektakel-Diplomatie ersetzt Militärstrategie, Moskau setzte auf die Spaltung des Westens statt auf einen Sieg in der Ukraine."
       },
       "articles": [
         {
           "title": {
-            "en": "As Russia probes NATO airspace, Europe debates defending Ukraine’s skies",
-            "fr": "Tandis que la Russie sonde l'espace aérien de l'OTAN, l'Europe débat de la défense des cieux ukrainiens",
-            "es": "Mientras Rusia sondea el espacio aéreo de la OTAN, Europa debate defender los cielos de Ucrania",
-            "de": "Während Russland NATO-Luftraum sondiert, debattiert Europa über die Verteidigung ukrainischer Himmel"
+            "en": "Putin hosts Slovakian prime minister Fico, a rare visit to Moscow by an EU leader",
+            "fr": "Poutine reçoit le premier ministre slovaque Fico, une visite rare à Moscou d'un leader de l'UE",
+            "es": "Putin recibe al primer ministro eslovaco Fico, una rara visita a Moscú de un líder de la UE",
+            "de": "Putin empfängt Slowakiens Premierminister Fico, ein seltener Besuch eines EU-Führers in Moskau"
           },
-          "source": "Atlantic Council",
-          "date": "Dec 22, 2026",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbUk3dHFEdHJNU3VGMFlOWldwLXhfZ2RFUWxlYzZRTmtDQUdjSXpBa1JEclA4eUZBcGdNSk04Y0wwcDBPc3cyXzAtazZrNnBsdGxjZXpZWUdJa0ZHYzVxdXNjczVmT3ZKX20talB6T2pxdVFpcGlDNVRpWl8wSUIwQ2NvT0txSDl3MnlFY0U5MkpPdEJ0bzBZTlBlSzUxMzIwVWYyRHFkWnQwc2hTdG1FUVg5UXRUME5xRzV3VXpPYw?oc=5",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "date": "Dec 28, 2026",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYklZcldaaVV0b21sdFRsdmZnQUh5ZmhXRDljNDNQR1ZGcWxwYi1qQjZaRW9WVUVHenJkc1RILXBmVXRCUGpQUlE5MXRSSUgyRVktaVN2VU5hdnRvdEdETDBpREdwZTJvcEc5TVkzLXo5OHU3blo3aHc3V3J0Q2RQTkRyYVIzb1p3UUgxMjI3SjlRbHdmbXBMWlhDQjZjSFhsb0NvcEt1UTZ0d9IBrwFBVV95cUxNenhqVnpHRWE2ZE9KVnByMXRveVNONl9hRDY0UmUyWm1YUjJpN1FIS2xUUmF3OUVEN2JrdjU0TkFCdjdhU0NBazU0TzFhMU9HMC0wMzdFMnBkcllaSU9sNFAyYkdJcUlVRl9vLXlITWRYQ254LU1hZU9vUTVTWFFEZkROb0owSXAwVlFKZ1JyZ0NUTGNBbF9rNnJYdWhQUjBaeW5aNHlOZEp5cXZQNmNZ?oc=5",
           "axis": "SPECTACLE",
           "impact": 2,
           "note": {
-            "en": "Routine airspace violations: aggression theater, testing NATO nerve rather than serious strategy.",
-            "fr": "Violations d'espace aérien de routine : du théâtre d'agression, tester les nerfs de l'OTAN plutôt qu'une véritable stratégie.",
-            "es": "Violaciones rutinarias del espacio aéreo: teatro de agresión, poner a prueba los nervios de la OTAN más que estrategia seria.",
-            "de": "Routinemäßige Luftraumverletzungen: Aggressions-Theater, NATO-Nerven testen statt echte Strategie."
+            "en": "Putin courts an EU outlier for PR while his military collapses; governance by diplomatic theater, not results.",
+            "fr": "Poutine courtise un marginal de l'UE pour son image tandis que son armée s'effondre ; gouvernance par théâtre diplomatique, pas par résultats.",
+            "es": "Putin corteja a un marginado de la UE para hacer relaciones públicas mientras su ejército se desmorona; gobierno por teatro diplomático, no por resultados.",
+            "de": "Putin umgarnt einen EU-Außenseiter für PR, während seine Armee zusammenbricht; Regierungsführung durch diplomatisches Theater, nicht durch Ergebnisse."
           }
         },
         {
           "title": {
-            "en": "First Russia-Ukraine Christmas Ceasefire Comes Into Force After Deadly Strikes.",
-            "fr": "Le premier cessez-le-feu de Noël Russie-Ukraine entre en vigueur après des frappes meurtrières.",
-            "es": "El primer alto el fuego navideño Rusia-Ucrania entra en vigor tras ataques mortales.",
-            "de": "Erster Russland-Ukraine-Weihnachtswaffen­stillstand tritt nach tödlichen Angriffen in Kraft."
+            "en": "Zelensky warns of Russia strikes before New Year as thousands without heating in Kyiv",
+            "fr": "Zelensky avertit des frappes russes avant la nouvelle année alors que des milliers sont sans chauffage à Kyiv",
+            "es": "Zelensky advierte de ataques rusos antes de Año Nuevo mientras miles carecen de calefacción en Kyiv",
+            "de": "Zelensky warnt vor russischen Angriffen vor Silvester, während Tausende in Kyiv ohne Heizung sind"
           },
-          "source": "Time Magazine",
-          "date": "Dec 23, 2026",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMmcwQWYteXM3Q1JMZ2UtY1JRc1FpRGk0cHJDbm5meHYtckFkNlBnSjd1WUM4czRETjJYeThiVUJLUng2b01RVHdmYTRtRGNpVlllOFRxMEhFVS1Ebzlxalg3N1d0bGdha3BJazc1b3ZhWjBOQXhWVm9Rc1FNaDBXRkJ0aw?oc=5",
+          "source": "AFP.com",
+          "date": "Dec 26, 2026",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdW1BMF9DVDVsZktKMDM4akdha0x5ZHNHbVk1VktHUVhkcUFIUXl6aEFwbWVjZjMzQ2FjeV80NWtVMmVha2gyUjZydjM5cDljVlFnNnNXNUt6blc0TWRCbEVlSzgwNmJPVW95cGhSc2xMWm50ZGF2R1hjYm1ZcWg4MFFEREF4Nm9uOG1mTFB1TGE5S1NnT0pr?oc=5",
           "axis": "FUTURE",
-          "impact": -1,
+          "impact": 3,
           "note": {
-            "en": "Christmas ceasefire, however fragile, is a rare pause, humanity briefly outweighs attrition logic.",
-            "fr": "Un cessez-le-feu de Noël, aussi fragile soit-il, est une rare pause, l'humanité l'emporte brièvement sur la logique d'usure.",
-            "es": "Un alto el fuego navideño, por frágil que sea, es una rara pausa, la humanidad supera brevemente la lógica de desgaste.",
-            "de": "Ein Weihnachtswaffen­stillstand, so fragil er auch sein mag, ist eine seltene Verschnaufpause, Menschlichkeit überwiegt kurzzeitig die Abnutzungslogik."
+            "en": "Five years of war leave Ukrainian cities without heat heading into winter; strategy is grinding attrition, not exit planning.",
+            "fr": "Cinq ans de guerre laissent les villes ukrainiennes sans chauffage à l'approche de l'hiver ; la stratégie est l'attrition prolongée, pas la planification de sortie.",
+            "es": "Cinco años de guerra dejan ciudades ucranianas sin calefacción cuando llega el invierno; la estrategia es el desgaste prolongado, no la planificación de salida.",
+            "de": "Fünf Jahre Krieg hinterlassen ukrainische Städte ohne Heizung zum Wintereinbruch; Strategie ist Zermürbungskrieg ohne Ausstiegspläne."
           }
         },
         {
           "title": {
             "en": "Sinking or Digging In? Russia’s Trajectory After Five Years of War",
-            "fr": "Sombrer ou s'enfoncer ? La trajectoire de la Russie après cinq ans de guerre",
-            "es": "¿Hundirse o atrincherarse? La trayectoria de Rusia después de cinco años de guerra",
-            "de": "Sinken oder sich eingraben? Russlands Lage nach fünf Jahren Krieg"
+            "fr": "Couler ou s'enraciner ? La trajectoire de la Russie après cinq ans de guerre",
+            "es": "¿Hundiéndose o atrincherándose? La trayectoria de Rusia después de cinco años de guerra",
+            "de": "Sinken oder Eingraben? Russlands Flugbahn nach fünf Jahren Krieg"
           },
           "source": "Carnegie Endowment for International Peace",
           "date": "Dec 24, 2026",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUUdQZjgwYzQtQ04wNnJfam5QN0NLOFQ0UFVSeDlpcHVlejJjR04xUXBaS25kREZnd3YxTzVBNEhQb3d1c1p4VXUza2VfNWJ3YThYalBkbWZLUi12dVQtVlg0bE4xOHh3RE1NeGk5djh5R0pUbl90bXVoaFAxbF9MVHhuRGdHUVk3LVg0LXR6a2dIWi1oaXR0ekF0c0tJZw?oc=5",
           "axis": "CRIT",
-          "impact": 3,
+          "impact": 2,
           "note": {
-            "en": "Five years of war with no exit strategy visible; propaganda of 'digging in' masks strategic exhaustion and information control.",
-            "fr": "Cinq ans de guerre sans stratégie de sortie visible ; la propagande du « s'enfoncer » masque l'épuisement stratégique et le contrôle de l'information.",
-            "es": "Cinco años de guerra sin estrategia de salida visible; la propaganda del « atrincheramiento » oculta el agotamiento estratégico y el control de la información.",
-            "de": "Fünf Jahre Krieg ohne sichtbare Ausstiegsstrategie; die Propaganda des « sich Eingrabenx » verdeckt strategische Erschöpfung und Informationskontrolle."
+            "en": "Official framing of 'digging in' signals no self-correction, no admission of failure, propaganda over reality assessment.",
+            "fr": "Le discours officiel du « s'enraciner » signale aucune auto-correction, aucun aveu d'échec, la propagande plutôt que l'évaluation de la réalité.",
+            "es": "El discurso oficial de « atrincherarse » señala ninguna autocorrección, ninguna admisión de fracaso, propaganda sobre evaluación de la realidad.",
+            "de": "Die offizielle Formulierung des « Eingraben » signalisiert keine Selbstkorrektur, kein Schuldeingeständnis, Propaganda statt Wirklichkeitsbewertung."
           }
         }
       ],
@@ -266,7 +266,7 @@
         "PUBLIC": 98,
         "KNOW": 100,
         "CRIT": 100,
-        "FUTURE": 99
+        "FUTURE": 100
       }
     },
     {
@@ -381,47 +381,28 @@
       "name": "United Kingdom",
       "flag": "🇬🇧",
       "continent": "Europe",
-      "score": 52,
-      "trend": 0,
-      "gdp_adjusted": 49,
+      "score": 51,
+      "trend": -1,
+      "gdp_adjusted": 48,
       "headline": {
-        "en": "UK arrests 4,000+ for peaceful protest while banning energy drinks: priorities.",
-        "fr": "Le Royaume-Uni arrête 4 000+ personnes pour protestation pacifique tout en interdisant les boissons énergisantes : les priorités, quoi.",
-        "es": "Reino Unido detiene a 4.000+ personas por protestar pacíficamente mientras prohíbe bebidas energéticas: prioridades.",
-        "de": "Großbritannien verhaftet 4.000+ für friedliche Proteste während es Energydrinks verbietet: Prioritäten."
+        "en": "UK bans high-caffeine energy drinks for under-16s: nanny state or public health?",
+        "fr": "Le Royaume-Uni interdit les boissons énergisantes hautement caféinées aux moins de 16 ans : État-nounou ou santé publique ?",
+        "es": "Reino Unido prohíbe bebidas energéticas con alto contenido de cafeína a menores de 16: ¿estado niñera o salud pública?",
+        "de": "Großbritannien verbietet koffeinhaltige Energydrinks für unter 16-Jährige: Nanny-Staat oder Volksgesundheit?"
       },
       "why": {
-        "en": "A government cracking down on dissent while micromanaging vending machines is performing competence theatre, not exercising it.",
-        "fr": "Un gouvernement qui réprime la dissidence tout en microgerant les distributeurs automatiques se livre à du spectacle de compétence, pas à l'exercice réel du pouvoir.",
-        "es": "Un gobierno que reprime la disidencia mientras microgestiona máquinas expendedoras realiza un teatro de competencia, no competencia real.",
-        "de": "Eine Regierung, die Dissidenten unterdrückt, während sie Automaten mikroverwaltet, betreibt Kompetenztheater, keine echte Kompetenz."
+        "en": "A rare evidence-based intervention on youth health, competent governance, but Britain's tabloids will scream about woke overreach.",
+        "fr": "Une rare intervention basée sur des preuves pour la santé des jeunes, gouvernance compétente, mais les tabloïds britanniques vont hurler à l'autoritarisme woke.",
+        "es": "Una rara intervención basada en evidencia para la salud juvenil, gobernanza competente, pero la prensa tabloide británica gritará sobre exceso autoritario.",
+        "de": "Eine seltene evidenzbasierte Intervention zur Jugendgesundheit, kompetente Regierungsführung, aber Britanniens Boulevardpresse wird über Woke-Übergriffe heulen."
       },
       "articles": [
         {
           "title": {
-            "en": "UNITED KINGDOM: OVER 4000 ARRESTED FOR PEACEFUL PROTEST (Seventh 77.25)",
-            "fr": "ROYAUME-UNI : PLUS DE 4 000 ARRESTATIONS POUR PROTESTATION PACIFIQUE (Seventh 77.25)",
-            "es": "REINO UNIDO: MÁS DE 4 000 DETENIDOS POR PROTESTA PACÍFICA (Seventh 77.25)",
-            "de": "GROßBRITANNIEN: ÜBER 4.000 FESTNAHMEN FÜR FRIEDLICHE PROTESTE (Seventh 77.25)"
-          },
-          "source": "Amnesty International USA",
-          "date": "Dec 20, 2026",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYjMwcFpLYlR5bGhVZndqd2E1dUE5R3dJNXNjZFpvUEhoZ01ZcVUzeFl0VWVTNDFoVU1BVU44Nk5SQTVqTENTUHl5MzFzb0tIZDhkUDRKNHc5Q0d6Z1diMUJhOGFMSjYzd256dnlZWmFMQzF5TlVySTByTl9MZDdPblY0eGZfZVRhT2dmNFZBTHQxUzZ4aTJzY015dDMydw?oc=5",
-          "axis": "CRIT",
-          "impact": 4,
-          "note": {
-            "en": "Mass arrests of peaceful protesters erode press freedom and chilling dissent, the machinery of authoritarianism, not democracy.",
-            "fr": "Les arrestations massives de manifestants pacifiques érodent la liberté de la presse et étouffent la dissidence, la machinerie de l'autoritarisme, pas la démocratie.",
-            "es": "Las detenciones masivas de manifestantes pacíficos erosionan la libertad de prensa y sofocan la disidencia, la maquinaria del autoritarismo, no de la democracia.",
-            "de": "Massenverhaftungen friedlicher Demonstranten untergraben die Pressefreiheit und ersticken Widerspruch, die Maschinerie des Autoritarismus, nicht der Demokratie."
-          }
-        },
-        {
-          "title": {
             "en": "UK government to ban sale of high-caffeine energy drinks to under 16s",
-            "fr": "Le gouvernement britannique va interdire la vente de boissons énergisantes hautement caféinées aux moins de 16 ans",
-            "es": "El gobierno británico prohíbe la venta de bebidas energéticas altamente cafeínadas a menores de 16 años",
-            "de": "Britische Regierung verbietet den Verkauf hochkoffeinhaltiger Energydrinks an unter 16-Jährige"
+            "fr": "Le gouvernement britannique interdit la vente de boissons énergisantes hautement caféinées aux moins de 16 ans",
+            "es": "El gobierno británico prohíbe la venta de bebidas energéticas con alto contenido de cafeína a menores de 16 años",
+            "de": "Britische Regierung verbietet Verkauf von koffeinhaltigen Energydrinks an unter 16-Jährige"
           },
           "source": "Legal 500",
           "date": "Dec 22, 2026",
@@ -429,29 +410,48 @@
           "axis": "PUBLIC",
           "impact": -2,
           "note": {
-            "en": "Banning high-caffeine drinks to minors is paternalistic nanny-state stuff, but evidence-based public health beats corporate profits for once.",
-            "fr": "Interdire les boissons caféinées aux mineurs, c'est du nanny-state paternaliste, mais au moins la santé publique fondée sur des preuves écrase les profits des entreprises pour une fois.",
-            "es": "Prohibir bebidas cafeínadas a menores es paternalismo de estado niñera, pero al menos la salud pública basada en evidencia vence a las ganancias corporativas por una vez.",
-            "de": "Koffeinhaltige Getränke für Minderjährige zu verbieten ist paternalistischer Nanny-State-Unsinn, aber immerhin schlägt evidenzbasierte Gesundheit Konzerngewinne."
+            "en": "Regulatory move protecting minors from documented health harms; prioritizes public good over industry profit.",
+            "fr": "Mesure réglementaire protégeant les mineurs des risques sanitaires documentés ; privilégie l'intérêt collectif au profit de l'industrie.",
+            "es": "Medida regulatoria que protege a menores de daños sanitarios documentados; prioriza el bien público sobre la ganancia industrial.",
+            "de": "Regulatorische Maßnahme zum Schutz von Minderjährigen vor dokumentierten Gesundheitsschäden; prioritiert Gemeinwohl vor Industrieprofiten."
           }
         },
         {
           "title": {
-            "en": "What we know about the law on UK graduate prioritisation",
-            "fr": "Ce qu'il faut savoir sur la loi britannique de priorisation des diplômés universitaires",
-            "es": "Lo que necesitas saber sobre la ley de priorización de graduados en Reino Unido",
-            "de": "Was man über das britische Gesetz zur Absolventen-Priorisierung wissen muss"
+            "en": "792 unelected members in ermine robes: why the British prime minister wants to reform the House of Lords",
+            "fr": "792 membres non élus en robes d'hermine : pourquoi le Premier ministre britannique veut réformer la Chambre des Lords",
+            "es": "792 miembros no electos en togas de armiño: por qué el primer ministro británico quiere reformar la Cámara de los Lores",
+            "de": "792 ungewählte Mitglieder in Hermelin-Roben: Warum der britische Premierminister das Oberhaus reformieren will"
           },
-          "source": "BMA",
-          "date": "Dec 22, 2026",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRmdRRlZ5TkpINjVVczhkZ0I4alF3Ny1na2ZhZ1ZSYzRGOHhrOUdJMG56STE3S04tbXI3Q2d5eHk5TUpjSGVjRHBCcHJNellWQjhKOFJnSTVZQ04wMFp6YnRHZkFNZ3dibEo1eDNsVzZGSC1qeGRWRmF1eGVnenlHenAyV1dFUWF6a3JSNVIyWVZaaUhjX1lGZk1kWWs5ZlRheElNM1FWSmo1cUJCYnNVbTFHMWNDTEZ3QkJlNkdubWE?oc=5",
+          "source": "Le Temps",
+          "date": "Dec 26, 2026",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMUViUU5iZEc3ZEk2YmFEamFYMXFUQnRjRUtsTUhRdFNFY1RlMnRDaTdrRUlPZGJnOU1odS1QTWlRVGItWHZaaVBQdTBaS0lUTkMyWk5uRURaMnFueHRPNkpkTGFTWXE4czhOWTBCMTNqT2JzNm82MU5pQTBnMU15bExYX1lzNUwtbXk5N29ZQ0N1ZE1GYk1veXNrUllLT3lxd2d2Y3BIX0l5M1FFaFJMbUFlUmhpdTV0US0wZDVrdGwwdGs4VVdrMHpRN09SUmZqbm1FOHc5bFBiZw?oc=5",
           "axis": "KNOW",
           "impact": -1,
           "note": {
-            "en": "Graduate prioritisation policy engages with labour-market expertise, a small signal that institutions still talk to professionals.",
-            "fr": "La politique de priorisation des diplômés s'appuie sur l'expertise du marché du travail, un petit signal que les institutions dialoguent encore avec les professionnels.",
-            "es": "La política de priorización de graduados se basa en experiencia del mercado laboral, una pequeña señal de que las instituciones todavía hablan con profesionales.",
-            "de": "Die Absolventen-Priorisierungspolitik bezieht sich auf Arbeitsmarktfachkompetenz, ein kleines Zeichen, dass Institutionen noch mit Profis sprechen."
+            "en": "Lords reform signals effort to modernize a 792-member hereditary anachronism; long overdue but glacially slow.",
+            "fr": "La réforme des Lords signale une volonté de moderniser un anachronisme héréditaire de 792 membres ; largement attendue mais d'une lenteur glaciale.",
+            "es": "La reforma de los Lores señala un esfuerzo por modernizar un anacronismo hereditario de 792 miembros; hace falta desde hace tiempo pero avanzan a paso de caracol.",
+            "de": "Lords-Reform signalisiert Bemühungen, ein 792-köpfiges erbliches Relikt zu modernisieren; längst überfällig, aber im Schneckentempo."
+          }
+        },
+        {
+          "title": {
+            "en": "Brexit | Meaning, Referendum, Date, & Consequences",
+            "fr": "Brexit | Sens, Référendum, Date et Conséquences",
+            "es": "Brexit | Significado, Referéndum, Fecha y Consecuencias",
+            "de": "Brexit | Bedeutung, Referendum, Datum und Folgen"
+          },
+          "source": "Britannica",
+          "date": "Dec 26, 2026",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zQlVHUlNLbVZ5OVlWOVhsTjVDanJyRU5UaU9xWTJmRTdDUGJFTWhzQWtibENGbkdsekZENnFlUG9nbmpjVTZmMGZWV1gyRlk4?oc=5",
+          "axis": "FUTURE",
+          "impact": 0,
+          "note": {
+            "en": "Brexit retrospective; historical, not today's news, no fresh nudge.",
+            "fr": "Rétrospective sur le Brexit ; historique, pas de l'actualité, aucun rebondissement frais.",
+            "es": "Retrospectiva sobre Brexit; histórico, no es noticia de hoy, sin novedades frescas.",
+            "de": "Brexit-Rückblick; historisch, nicht heute, kein neuer Aufschlag."
           }
         }
       ],
@@ -459,7 +459,7 @@
         "SCI": 2,
         "SPECTACLE": 100,
         "PUBLIC": 0,
-        "KNOW": 8,
+        "KNOW": 7,
         "CRIT": 100,
         "FUTURE": 0
       }
@@ -576,28 +576,28 @@
       "name": "India",
       "flag": "🇮🇳",
       "continent": "Asia",
-      "score": 72,
-      "trend": 0,
-      "gdp_adjusted": 68,
+      "score": 71,
+      "trend": -1,
+      "gdp_adjusted": 67,
       "headline": {
-        "en": "India bans dissent: foreigners and diaspora silenced from anti-government protests.",
-        "fr": "L'Inde muselle la dissidence : étrangers et diaspora réduits au silence lors des manifestations antigouvernementales.",
-        "es": "India prohíbe la disidencia: extranjeros y diáspora silenciados en protestas antigubernamentales.",
-        "de": "Indien verbietet Widerspruch: Ausländer und Diaspora bei Regierungsprotesten zum Schweigen gebracht."
+        "en": "India bans dissent from foreigners; free speech now a domestic-only luxury.",
+        "fr": "L'Inde interdit la dissidence aux étrangers ; la liberté d'expression devient un luxe réservé aux autochtones.",
+        "es": "India prohíbe la disidencia de extranjeros; la libertad de expresión ahora es un lujo solo para locales.",
+        "de": "Indien verbietet Widerspruch von Ausländern; Meinungsfreiheit ist jetzt ein Luxus nur für Einheimische."
       },
       "why": {
-        "en": "A democracy that fears its own citizens' speech, especially abroad, has crossed into authoritarian territory; the baseline of 72 is not being kind enough.",
-        "fr": "Une démocratie qui redoute la parole de ses propres citoyens, surtout à l'étranger, a basculé en territoire autoritaire ; la note de 72 est déjà bien clémente.",
-        "es": "Una democracia que teme la palabra de sus propios ciudadanos, especialmente en el extranjero, ha cruzado hacia territorio autoritario; la puntuación de 72 es ya demasiado indulgente.",
-        "de": "Eine Demokratie, die die Redefreiheit ihrer eigenen Bürger fürchtet, besonders im Ausland, ist in autoritäres Territorium abgerutscht; der Wert von 72 ist bereits viel zu kulant."
+        "en": "A government that fears outside witnesses to protest is a government that knows its grip is slipping.",
+        "fr": "Un gouvernement qui redoute les témoins extérieurs aux manifestations est un gouvernement qui sent son emprise s'échapper.",
+        "es": "Un gobierno que teme testigos externos a las protestas es un gobierno que sabe que su control se le escurre entre los dedos.",
+        "de": "Eine Regierung, die externe Beobachter von Protesten fürchtet, ist eine Regierung, die weiß, dass ihre Kontrolle entgleitet."
       },
       "articles": [
         {
           "title": {
             "en": "India bans foreigners and OCI holders from participating in anti-government protests",
-            "fr": "L'Inde interdit aux étrangers et détenteurs de visa OCI de participer aux manifestations antigouvernementales",
+            "fr": "L'Inde interdit aux étrangers et aux titulaires d'OCI de participer aux manifestations anti-gouvernementales",
             "es": "India prohíbe a extranjeros y titulares de OCI participar en protestas antigubernamentales",
-            "de": "Indien verbietet Ausländern und OCI-Inhabern die Teilnahme an Regierungsprotesten"
+            "de": "Indien verbietet Ausländern und OCI-Inhabern, an Anti-Regierungs-Protesten teilzunehmen"
           },
           "source": "BBC",
           "date": "Dec 22, 2026",
@@ -605,55 +605,55 @@
           "axis": "CRIT",
           "impact": 4,
           "note": {
-            "en": "Banning free assembly and speech by foreigners/diaspora is state-level propaganda enforcement; press freedom dies when the state pre-emptively silences dissent.",
-            "fr": "Interdire l'assemblée libre et la parole aux étrangers/diaspora, c'est faire appliquer la propagande d'État ; la liberté de presse meurt quand l'État étrangle la dissidence par anticipation.",
-            "es": "Prohibir la libre asamblea y expresión de extranjeros/diáspora es hacer cumplir la propaganda estatal; la libertad de prensa muere cuando el Estado sofoca la disidencia de antemano.",
-            "de": "Versammlungs- und Redefreiheit von Ausländern/Diaspora zu verbieten ist Durchsetzung von Staatspropaganda; Pressefreiheit stirbt, wenn der Staat Widerspruch präventiv erstickt."
+            "en": "Silencing foreign observers of protests is a classic authoritarian move: control the narrative, eliminate accountability.",
+            "fr": "Réduire au silence les observateurs étrangers des manifestations est un classique autoritaire : contrôler le récit, éliminer la responsabilité.",
+            "es": "Silenciar a observadores extranjeros de protestas es un movimiento autoritario clásico: controlar la narrativa, eliminar la rendición de cuentas.",
+            "de": "Ausländische Protesterbeobachter zum Schweigen zu bringen ist ein autoritärer Klassiker: Kontrolle über die Erzählung, Beseitigung von Rechenschaftspflicht."
           }
         },
         {
           "title": {
-            "en": "India plans crewed Gaganyaan mission by 2028: minister of state",
-            "fr": "L'Inde prépare sa mission Gaganyaan habitée pour 2028 : ministre d'État",
-            "es": "India planea misión Gaganyaan tripulada para 2028: ministro de Estado",
-            "de": "Indien plant bemannte Gaganyaan-Mission bis 2028: Staatsminister"
+            "en": "Foreigners can’t protest in India. Can foreign media still cover them freely?",
+            "fr": "Les étrangers ne peuvent pas manifester en Inde. Les médias étrangers peuvent-ils toujours les couvrir librement ?",
+            "es": "¿Los extranjeros no pueden protestar en India? ¿Pueden los medios extranjeros cubrirlas libremente?",
+            "de": "Ausländer können in Indien nicht protestieren. Können ausländische Medien sie trotzdem frei berichten?"
           },
-          "source": "FlightGlobal",
-          "date": "Dec 23, 2026",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdTdyWGdTZkU5NGIxZzduTEFxQnQzb1JxeXA1X0F2TDF4NGdnUWY4NDdjVVZuZHZoNnRkUzc1TGJwVHZmN05kbHcwRjA1VTVWc1d3bFNINy1CMDVHb3Y5b1d2RDlqSjkwZnE0ZWFMdTlYeE51dzFvXzRtSEhvdXVvbEpfN0ZfOUFFclJCeWFFUDAwMUxCNDFZN0JmajhXU3F4akxLeGNPNlNCQQ?oc=5",
-          "axis": "FUTURE",
+          "source": "Newslaundry",
+          "date": "Dec 22, 2026",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV0pIRWl6U1pYMFM3enNtU2dSb3lMUVdkMERWckZrWHNWTGVxUlZSTjVRbV9mTlFoemsyXzlYQVZBOWszZGxickNDUHNndHd6d3BHRmpuSWZXTHFkTWpGb1YzaHY0a0Y1M1lXRFg0SG1PUHZaQUZ5LTdRMVd3ekFSR2RtTlpmNmlVaXhWbkY4M3RZbXRIc2VoS3RaOENLWl9TQmxlaUZ3bGlJNWJRSXRpWGxTb9IByAFBVV95cUxNNmxfdHRLZlRCU002UXZnV193SXN1Z3o2ZHQ0enhGSVhDa2daWTlGeHBpZ3p1a0gxeXQ3UUdlSFJES0JTWFVqOTlCYUY1M1NSa2UxUmpEZVFVTmxhRFNnQ2hTYkxPMUtBcXcwU21qYUZXVWNiYXBDZlZ2S1RrZ3BuNjdBYUZaX2gtbXBfNHIxTS16VG9PQkZUUUNwcExybktvd3hMQlJFdV9VeVN6Z1lJbzNxcTFhSVV6TGhhU1Z0cWNuZmFOZmx2Uw?oc=5",
+          "axis": "CRIT",
+          "impact": 3,
+          "note": {
+            "en": "Foreign media now operating under implicit threat; free press coverage of dissent becomes a legal minefield.",
+            "fr": "Les médias étrangers opèrent désormais sous menace implicite ; la couverture médiatique libre de la dissidence devient un champ de mines juridique.",
+            "es": "Medios extranjeros operan ahora bajo amenaza implícita; la cobertura libre de la prensa sobre la disidencia se convierte en un campo minado legal.",
+            "de": "Ausländische Medien operieren jetzt unter impliziter Bedrohung; freie Presseberichterstattung über Dissidenz wird zum rechtlichen Minenfeld."
+          }
+        },
+        {
+          "title": {
+            "en": "EXCLUSIVE: WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
+            "fr": "EXCLUSIF : WhatsApp ciblée par l'examen antitrust indien pour son blocage des agents IA rivaux",
+            "es": "EXCLUSIVA: WhatsApp bajo escrutinio antimonopolio de India por bloquear agentes IA rivales",
+            "de": "EXKLUSIV: WhatsApp von indischer Kartellbehörde unter Druck wegen Blockierung von Konkurrenz-KI-Agenten"
+          },
+          "source": "Reuters",
+          "date": "Dec 22, 2026",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQblVwSHZTdWpsVWg1VFg4RUF3YUQ4X1BidHFuaG5xRDNKZjhUbTgwMDQ0YVpKU2REdWI0Tl9JZmprb2s1bzVzRmRWeUlINmZuQV9qUDRTbG1aTjF1UE1RckxGZk1neTBDUE9IaE5pdUY0MklmQTdCZDVqVmVHSFVqeUdtVmw3WnUyLXZEMlFDX1dRZXB5Wi1QbE90dWd6YVZodDRodW1ZdGJKdzFoeXhIcF9oRTN3dURPQWc?oc=5",
+          "axis": "PUBLIC",
           "impact": -2,
           "note": {
-            "en": "Crewed spaceflight by 2028 signals long-term ambition and institutional competence; a rare forward-looking, science-backed commitment in an otherwise grim week.",
-            "fr": "Un vol spatial habité d'ici 2028 affiche une ambition durable et une compétence institutionnelle réelle ; un rare engagement rationnel et fondé sur la science dans une semaine autrement lugubre.",
-            "es": "Un vuelo espacial tripulado para 2028 señala ambición a largo plazo y competencia institucional real; un raro compromiso prospectivo y basado en ciencia en una semana por lo demás desalentadora.",
-            "de": "Ein bemannter Raumflug bis 2028 signalisiert echte Langzeitambitionen und institutionelle Kompetenz; eine rare, zukunftsorientierte und wissenschaftlich fundierte Zusage in einer ansonsten düsteren Woche."
-          }
-        },
-        {
-          "title": {
-            "en": "The economics of India’s standalone battery storage projects",
-            "fr": "L'économie des projets de stockage d'énergie autonomes en Inde",
-            "es": "La economía de los proyectos de almacenamiento de baterías autónomos de India",
-            "de": "Die Ökonomie von Indiens eigenständigen Batteriespeicherprojekten"
-          },
-          "source": "Institute for Energy Economics and Financial Analysis (IEEFA)",
-          "date": "Dec 23, 2026",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLXBuN2pkS3dHQVdaN1UyTWtTM0pFWEJaZU1DMW9FWnNLa3Vaamx3QkhlRURFVEg1ZnBsS0xHNkVEQ3lQTUxsSjRLSnFMUHVkOXdQZUo3VXhpeGpKUEN1Mnd0SFF6UzRUODhDTWJfTm04dTZ6a2dEQ09WZkxnbjBTX1J6S3BGTDA?oc=5",
-          "axis": "FUTURE",
-          "impact": -1,
-          "note": {
-            "en": "Battery storage projects show India taking energy transition seriously; unglamorous but sensible infrastructure beats spectacle.",
-            "fr": "Ces projets d'accumulation d'énergie montrent que l'Inde prend la transition énergétique au sérieux ; une infrastructure efficace et sans fla-fla vaut mieux que du spectacle.",
-            "es": "Los proyectos de almacenamiento de energía muestran que India se toma en serio la transición energética; infraestructura sin glamour pero sensata supera al espectáculo.",
-            "de": "Batteriespeicherprojekte zeigen, dass Indien die Energiewende ernst nimmt; unglamouröse, aber sinnvolle Infrastruktur schlägt Spektakel."
+            "en": "Antitrust scrutiny of WhatsApp's AI-blocking is rare institutional pushback against corporate capture; a small win for competition.",
+            "fr": "L'examen antitrust de WhatsApp pour blocage d'IA est une riposte institutionnelle rare contre la capture corporatiste ; une petite victoire pour la concurrence.",
+            "es": "El escrutinio antimonopolio de WhatsApp por bloquear IA es una represalia institucional rara contra la captura corporativa; una pequeña victoria para la competencia.",
+            "de": "Kartellprüfung von WhatsApps KI-Blockierung ist seltene institutionelle Gegenwehr gegen Unternehmenskapitulation; ein kleiner Sieg für den Wettbewerb."
           }
         }
       ],
       "axes": {
         "SCI": 57,
         "SPECTACLE": 98,
-        "PUBLIC": 89,
+        "PUBLIC": 87,
         "KNOW": 19,
         "CRIT": 100,
         "FUTURE": 0
@@ -664,27 +664,27 @@
       "name": "France",
       "flag": "🇫🇷",
       "continent": "Europe",
-      "score": 65,
-      "trend": 1,
-      "gdp_adjusted": 62,
+      "score": 64,
+      "trend": -1,
+      "gdp_adjusted": 61,
       "headline": {
-        "en": "France moves election to dodge May Day protests; Le Pen won't speak English.",
-        "fr": "La France décale l'élection pour esquiver les manifs du 1er Mai ; Le Pen refusera de parler anglais.",
-        "es": "Francia adelanta elecciones para evadir protestas del Primero de Mayo; Le Pen se niega a hablar inglés.",
-        "de": "Frankreich verlegt Wahl, um dem Tag der Arbeit auszuweichen; Le Pen spricht kein Englisch."
+        "en": "France scrambles election calendar to dodge May Day protests, governance by spectacle.",
+        "fr": "La France réorganise son calendrier électoral pour esquiver les manifs du 1er Mai, gouvernance de spectacle.",
+        "es": "Francia reorganiza su calendario electoral para eludir las protestas del Primero de Mayo, gobernanza de espectáculo.",
+        "de": "Frankreich wirbelt seinen Wahlkalender durcheinander, um Maifest-Proteste zu vermeiden, Regieren als Spektakel."
       },
       "why": {
-        "en": "Procedural gaming and nationalist posturing while facing austerity and market pressure, spectacle over substance.",
-        "fr": "Jeu procédural et postures nationalistes face à l'austérité et aux pressions des marchés, du spectacle plutôt que du vrai travail.",
-        "es": "Juego procesal y postureo nacionalista mientras se enfrenta a la austeridad y la presión de los mercados, espectáculo en lugar de sustancia.",
-        "de": "Verfahrensspielerei und nationalistische Posen angesichts von Sparmaßnahmen und Marktdruck, Schauspiel statt Substanz."
+        "en": "Moving a presidential election by a week to avoid post-strike disorder signals fear of public dissent over policy, not competent democratic process.",
+        "fr": "Décaler une élection présidentielle d'une semaine pour éviter le désordre post-grève signale la crainte d'une contestation populaire, pas un processus démocratique compétent.",
+        "es": "Aplazar una elección presidencial una semana para evitar el desorden posthuelga señala miedo a la disidencia pública, no un proceso democrático competente.",
+        "de": "Eine Präsidentschaftswahl um eine Woche verschieben, um Unruhen nach Streiks zu vermeiden, zeigt Angst vor öffentlichem Widerstand, nicht kompetente Demokratie."
       },
       "articles": [
         {
           "title": {
             "en": "France advances 2027 presidential election by a week",
-            "fr": "La France avance l'élection présidentielle 2027 d'une semaine",
-            "es": "Francia adelanta las elecciones presidenciales de 2027 una semana",
+            "fr": "La France avance l'élection présidentielle de 2027 d'une semaine",
+            "es": "Francia adelanta la elección presidencial de 2027 una semana",
             "de": "Frankreich verlegt die Präsidentschaftswahl 2027 um eine Woche vor"
           },
           "source": "Reuters",
@@ -693,58 +693,58 @@
           "axis": "SPECTACLE",
           "impact": 2,
           "note": {
-            "en": "Rescheduling elections to avoid protest optics is governing by theater, not principle.",
-            "fr": "Reporter les élections pour éviter le buzz des protestataires, c'est gouverner en metteur en scène, pas en homme d'État.",
-            "es": "Reprogramar elecciones para evitar la mala óptica de las protestas es gobernar como teatro, no como principio.",
-            "de": "Wahlen zu verschieben, um Protestoptik zu vermeiden, ist Regieren als Theater, nicht als Prinzip."
-          }
-        },
-        {
-          "title": {
-            "en": "France's Le Pen says won't speak English if president",
-            "fr": "Le Pen dit qu'elle ne parlera pas anglais si elle est présidente",
-            "es": "Le Pen dice que no hablará inglés si es presidenta",
-            "de": "Le Pen sagt, dass sie nicht Englisch spricht, wenn sie Präsidentin ist"
-          },
-          "source": "AFP.com",
-          "date": "Dec 21, 2026",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1waWlMRk1UWFpFcjNaZkVYRzFmbkxZLVh3NjJMVTJ4YlljNFNlR2xrRlQ3d3NoSjUyYmpGcDRnN2pwRDlaWnI0TzlESQ?oc=5",
-          "axis": "KNOW",
-          "impact": 1,
-          "note": {
-            "en": "Anti-intellectual posturing; refusing the language of diplomacy for nationalist brownie points.",
-            "fr": "Posture anti-intellectuelle ; refuser la langue de la diplomatie pour marquer des points nationalistes bon marché.",
-            "es": "Postureo anti-intelectual; rechazar el idioma de la diplomacia por puntos nacionalistas baratos.",
-            "de": "Anti-intellektuelle Posenerei; die Sprache der Diplomatie ablehnen für billige nationalistische Punkte."
+            "en": "Rescheduling a major election to sidestep a protest is cosmetic crisis management, not governing.",
+            "fr": "Reporter une élection majeure pour contourner une protestation, c'est du cosmétique en gestion de crise, pas de la gouvernance.",
+            "es": "Reprogramar una elección mayor para evadir una protesta es gestión de crisis cosmética, no gobernanza.",
+            "de": "Eine Hauptwahl verschieben, um einer Protestaktion auszuweichen, ist Kosmetik im Krisenmanagement, nicht Regierungshandeln."
           }
         },
         {
           "title": {
             "en": "France’s next president will choose austerity",
-            "fr": "Le prochain président de la France choisira l'austérité",
-            "es": "El próximo presidente de Francia elegirá austeridad",
-            "de": "Frankreichs nächster Präsident wird sich für Sparmaßnahmen entscheiden"
+            "fr": "Le prochain président français choisira l'austérité",
+            "es": "El próximo presidente francés elegirá la austeridad",
+            "de": "Frankreichs nächster Präsident wählt Sparpolitik"
           },
           "source": "Breakingviews",
           "date": "Dec 22, 2026",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUtBSUJkV1hLWjA2T1pXZHR1UFNZYmVQeFNyMnVRQ1hPUE4tVjR5Zl9tMEllVlJQZ2pQa2d4dFhRZm5sNFlBN3dndnJoRjFORkdHYjRlMjJLVEpDdnhwdk5KTGZaeFdDT1lZYUwtTW5oMzJnQjAxV19JNFg0RTF3eVFhclVjX3paWlMtNnluajRjRE5rSWNPc3g0YWJuZVRxRnZVNlRmM2kycnJreU1J?oc=5",
           "axis": "FUTURE",
-          "impact": 0,
+          "impact": 1,
           "note": {
-            "en": "Austerity talk is prudent fiscal housekeeping, not dumb, a rare sober note in a noisy week.",
-            "fr": "L'austérité, c'est de la bonne gestion budgétaire, pas de la bêtise, une note rare de lucidité dans une semaine chaotique.",
-            "es": "La austeridad es gestión fiscal sensata, no estupidez, una nota rara de cordura en una semana ruidosa.",
-            "de": "Spardiskurs ist vernünftige Haushaltsführung, nicht Dummheit, eine seltene Nüchternheitsnote in einer chaotischen Woche."
+            "en": "Austerity looms; France choosing short-term optics over long-term fiscal credibility.",
+            "fr": "L'austérité s'annonce ; la France sacrifiant la crédibilité fiscale à long terme pour l'esthétique politique immédiate.",
+            "es": "Se avecina la austeridad; Francia sacrificando credibilidad fiscal a largo plazo por óptica política inmediata.",
+            "de": "Sparpolitik steht bevor; Frankreich opfert langfristige Glaubwürdigkeit für sofortige politische Optik."
+          }
+        },
+        {
+          "title": {
+            "en": "France free of bird flu, minister says",
+            "fr": "La France libérée de la grippe aviaire, affirme le ministre",
+            "es": "Francia libre de gripe aviar, dice el ministro",
+            "de": "Frankreich frei von Vogelgrippe, sagt der Minister"
+          },
+          "source": "Reuters",
+          "date": "Dec 24, 2026",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYXE2cGxnNnJvYWVleDlQc0prUDRyNnNQRF9ZT0d2YWRtRTZBaDQ2dkJZNGZtM2J2YVpMNjQwSW9ZdEdmb1N2VlVCSkVxVDlxdFJCUDNLNjJDN2Vrc284LU9xQkdUdEVsUTU1ZnZVdFY0bFotdG5uOXV0a1JwTUl6VFBkWEdnQW82Q2ZpcGczd3dqb0lxc3JyTzFmV3hiYzk1N3I2aUUwSXFfdw?oc=5",
+          "axis": "PUBLIC",
+          "impact": -1,
+          "note": {
+            "en": "Bird flu all-clear is routine public health competence, not flashy, but reassuring.",
+            "fr": "Le feu vert sur la grippe aviaire est de la compétence sanitaire banale, pas spectaculaire, mais rassurant.",
+            "es": "El visto bueno sobre gripe aviar es competencia sanitaria de rutina, no espectacular, pero tranquilizador.",
+            "de": "Entwarnung bei Vogelgrippe ist Routine-Gesundheitskompetenz, nicht spektakulär, aber beruhigend."
           }
         }
       ],
       "axes": {
         "SCI": 22,
         "SPECTACLE": 100,
-        "PUBLIC": 73,
+        "PUBLIC": 72,
         "KNOW": 14,
         "CRIT": 100,
-        "FUTURE": 84
+        "FUTURE": 85
       }
     },
     {
@@ -756,73 +756,92 @@
       "trend": 0,
       "gdp_adjusted": 87,
       "headline": {
-        "en": "China threatens 'chaos' over chip bill while courting Trump, spectacle over strategy.",
-        "fr": "La Chine menace le « chaos » sur le projet de loi sur les puces tout en séduisant Trump, du spectacle plutôt que de la stratégie.",
-        "es": "China amenaza con 'caos' por proyecto de ley de chips mientras cortejan a Trump, espectáculo sobre estrategia.",
-        "de": "China droht mit 'Chaos' wegen Chipgesetz, während es Trump umgarnt, Spektakel statt Strategie."
+        "en": "China threatens rare earth retaliation as chip war escalates into tit-for-tat spectacle.",
+        "fr": "La Chine menace de représailles sur les terres rares alors que la guerre des puces se transforme en spectacle de tit-for-tat.",
+        "es": "China amenaza represalias de tierras raras mientras la guerra de chips se convierte en un espectáculo de toma y daca.",
+        "de": "China droht mit Vergeltungsmaßnahmen bei Seltenen Erden, während sich der Chipkrieg in ein Tit-for-Tat-Spektakel verwandelt."
       },
       "why": {
-        "en": "Beijing is simultaneously saber-rattling and schmoozing, the classic move of a regime that's lost the plot on sustained tech sovereignty.",
-        "fr": "Pékin brandit les sabres et fait du charme simultanément, le mouvement classique d'un régime qui a perdu le nord sur la souveraineté technologique durable.",
-        "es": "Beijing está simultáneamente intimidando y adulando, el movimiento clásico de un régimen que ha perdido la brújula en soberanía tecnológica sostenible.",
-        "de": "Beijing rattelt gleichzeitig mit dem Säbel und beschwichtigt; der klassische Schachzug eines Regimes, das bei nachhaltiger Technologiesouveränität den Verstand verloren hat."
+        "en": "Both superpowers are now openly weaponizing trade and resources instead of negotiating; expect more strongman posturing and less actual problem-solving.",
+        "fr": "Les deux superpuissances weaponisent ouvertement le commerce et les ressources au lieu de négocier ; attendez-vous à plus de gesticulation de strongman et moins de résolution réelle de problèmes.",
+        "es": "Ambas superpotencias ahora están abiertamente armando el comercio y los recursos en lugar de negociar ; espera más postureo de hombres fuertes y menos resolución real de problemas.",
+        "de": "Beide Supermächte bewaffnen nun offen Handel und Ressourcen, anstatt zu verhandeln ; erwarten Sie mehr Muskelspiele von Autokraten und weniger echte Problemlösung."
       },
       "articles": [
         {
           "title": {
-            "en": "China detains 60 people in diseased pork scandal",
-            "fr": "La Chine arrête 60 personnes dans un scandale de porc avarié",
-            "es": "China detiene a 60 personas en escándalo de cerdo enfermo",
-            "de": "China verhaftet 60 Menschen in Skandal um verdorbenes Schweinefleisch"
-          },
-          "source": "BBC",
-          "date": "Dec 21, 2026",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sUXZiWHNkUGRvOTNYSlI5eVJLc1JVMmh6Q0Z5TUpuOGxKYlVudzh0R0Q1Q2NPVk45ZEMwNlZGLWNqcWE1Z0hRNmlEbkc2ZHlWRzh1d3BaUnBzS2s?oc=5",
-          "axis": "PUBLIC",
-          "impact": 2,
-          "note": {
-            "en": "Detaining 60 people in a food-safety scandal signals institutional capture by provincial power brokers over coherent public health.",
-            "fr": "Arrêter 60 personnes pour un scandale de sécurité alimentaire signale une capture institutionnelle par des potentats provinciaux plutôt qu'une santé publique cohérente.",
-            "es": "Detener a 60 personas en un escándalo de seguridad alimentaria señala captura institucional por caciques provinciales sobre salud pública coherente.",
-            "de": "60 Menschen wegen eines Lebensmittelsicherheitsskandals zu verhaften deutet auf institutionelle Vereinnahmung durch Provinzpotentaten statt kohärente öffentliche Gesundheit hin."
-          }
-        },
-        {
-          "title": {
-            "en": "China vows to retaliate against US chip export controls",
-            "fr": "La Chine jure de riposter contre les contrôles des exportations de puces américaines",
-            "es": "China jura represalias contra controles de exportación de chips estadounidenses",
-            "de": "China schwört Vergeltung gegen US-Chipexportkontrollen"
-          },
-          "source": "AFP.com",
-          "date": "Dec 25, 2026",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRzV2MjFtYlpjZGVjT0tBVko3UXBpODllNUdGOVJKdk5uSl8zalB2dFBMQkZfSFZSeGhPaEVWNjFfVm5FTW9pVjJXRTlCNE9SMjhPZlpSZzdqd3U4ejdldW1jQlVRd1RTNEtEMW9mMW55U01vcEhJWW1FREo5ZlBLVg?oc=5",
-          "axis": "SPECTACLE",
-          "impact": 3,
-          "note": {
-            "en": "Generic retaliation threats are theater; real strategy would be building indigenous chip autonomy instead of posturing.",
-            "fr": "Les menaces de représailles génériques, c'est du théâtre ; la vraie stratégie serait de construire l'autonomie technologique plutôt que de faire du baratin.",
-            "es": "Las amenazas de represalia genérica son teatro; la verdadera estrategia sería construir autonomía de chips indígena en lugar de hacer gestos.",
-            "de": "Generische Vergeltungsdrohungen sind Schauspielerei; echte Strategie wäre der Aufbau indigener Chipautonomie statt Gehabe."
-          }
-        },
-        {
-          "title": {
             "en": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
             "fr": "EXCLUSIVITÉ : La Chine envisage des restrictions plus larges sur les exportations de terres rares dans l'affrontement sur le projet de loi américain sur les puces, selon des sources",
-            "es": "EXCLUSIVA: China considera restricciones más amplias en exportaciones de tierras raras en enfrentamiento por proyecto de ley de chips estadounidense, dicen fuentes",
-            "de": "EXKLUSIV: China erwägt umfassendere Beschränkungen bei Seltenerden-Exporten in Auseinandersetzung über US-Chipgesetz, Quellen berichten"
+            "es": "EXCLUSIVA: China considera restricciones más amplias a las exportaciones de tierras raras en el enfrentamiento por el proyecto de ley de chips estadounidense, según fuentes",
+            "de": "EXKLUSIV: China erwägt umfassendere Beschränkungen bei Seltenen-Erden-Exporten in Auseinandersetzung über US-Chipgesetz, Quellen berichten"
           },
           "source": "Reuters",
           "date": "Dec 24, 2026",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
           "axis": "FUTURE",
+          "impact": 2,
+          "note": {
+            "en": "Rare earth export curbs are economic leverage, not long-term strategy; short-term retaliation over sustainable competition.",
+            "fr": "Les restrictions d'exportation de terres rares sont un levier économique, pas une stratégie à long terme ; représailles à court terme plutôt que concurrence durable.",
+            "es": "Las restricciones a las exportaciones de tierras raras son palanca económica, no estrategia a largo plazo ; represalia a corto plazo en lugar de competencia sostenible.",
+            "de": "Beschränkungen bei Seltenen-Erden-Exporten sind wirtschaftliche Hebelwirkung, keine langfristige Strategie ; kurzfristige Vergeltung statt nachhaltiger Wettbewerb."
+          }
+        },
+        {
+          "title": {
+            "en": "China vows to retaliate against US chip export controls",
+            "fr": "La Chine jure de riposter contre les contrôles américains des exportations de puces",
+            "es": "China jura represalias contra los controles de exportación de chips estadounidenses",
+            "de": "China schwört Vergeltung gegen US-Chipexportkontrolle"
+          },
+          "source": "AFP.com",
+          "date": "Dec 25, 2026",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRzV2MjFtYlpjZGVjT0tBVko3UXBpODllNUdGOVJKdk5uSl8zalB2dFBMQkZfSFZSeGhPaEVWNjFfVm5FTW9pVjJXRTlCNE9SMjhPZlpSZzdqd3U4ejdldW1jQlVRd1RTNEtEMW9mMW55U01vcEhJWW1FREo5ZlBLVg?oc=5",
+          "axis": "SPECTACLE",
+          "impact": 2,
+          "note": {
+            "en": "Public vows of retaliation are theater; governance by threat rather than policy design.",
+            "fr": "Les promesses publiques de représailles sont du théâtre ; gouvernance par la menace plutôt que par la conception politique.",
+            "es": "Los juramentos públicos de represalia son teatro ; gobernanza por amenaza en lugar de diseño de políticas.",
+            "de": "Öffentliche Vergeltungsversprechen sind Theater ; Regieren durch Drohung statt Politikgestaltung."
+          }
+        },
+        {
+          "title": {
+            "en": "US and China agree to extend trade truce by six months",
+            "fr": "Les États-Unis et la Chine conviennent de prolonger la trêve commerciale de six mois",
+            "es": "Estados Unidos y China acuerdan prorrogar la tregua comercial seis meses",
+            "de": "USA und China einigen sich auf Verlängerung des Handelswaffenstillstands um sechs Monate"
+          },
+          "source": "BBC",
+          "date": "Dec 24, 2026",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1X3l4NWdPQUNGU1MyLUw0cHRnNl9SME9HYzVMQ1owekxxOUM2X0lDWVI5bllqUWdjOEozN1hYaWlpeEgwQ0UxWmVLd1BkdVBTTXV4VmpBZFkxSjQ?oc=5",
+          "axis": "CRIT",
+          "impact": -3,
+          "note": {
+            "en": "A six-month trade truce extension is boring, competent crisis-avoidance; both sides choosing negotiation over chest-thumping.",
+            "fr": "Une extension de trêve commerciale de six mois, c'est ennuyeux, c'est de l'évitement de crise compétent ; les deux camps choisissent la négociation plutôt que l'étalage de muscles.",
+            "es": "Una prórroga de tregua comercial de seis meses es aburrida, es evitar competentemente una crisis ; ambos bandos eligen la negociación sobre el alardeo.",
+            "de": "Eine sechsmonatige Verlängerung des Handelswaffenstillstands ist langweilig, kompetente Krisenvermeidung ; beide Seiten wählen Verhandlung statt Machtgehabe."
+          }
+        },
+        {
+          "title": {
+            "en": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+            "fr": "Les rendements des obligations records bas de la Chine alimentent les craintes d'une stagnation de type Japon",
+            "es": "Los rendimientos de bonos récord de China están alimentando preocupaciones sobre un estancamiento estilo Japón",
+            "de": "Chinas Rekordtiefs bei Anleiherenditen schüren Sorgen vor Stagnation im japanischen Stil"
+          },
+          "source": "CNBC",
+          "date": "Dec 22, 2026",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa3Rma01kSmFpMjhyc2swTmVYN3VMSDd4UVlzYkFFT0laYXlPbG11NHduU2owbVBxbW1FN29LR0VKbE1qTldjdXg1S2g3ZG8tYUtMdU15WTVjZjhsbk9PdVBvZXcxNXZYeVdra0R3R2pINDJZY1JSckJsckhTekY3NC1n0gGHAUFVX3lxTE1HcmNyYVYyZ2VWdEdpMFlQMmZEcy11N3dXcGlKcTY5RmdmQlRhME1HWWpYbmpsOUFjVVpVMV9sZ1BkZkFnTVNUeUxCV1dkMFNEM0xwa1piVWpabk1PZFpWY3VYT0hHSUJYSU1oSVNOS2xibklmckZYejAtYmFOOGxGZEIxMkR6SQ?oc=5",
+          "axis": "FUTURE",
           "impact": 1,
           "note": {
-            "en": "Rare earth export curbs are a rational long-term leverage play, marred by the fact it's reactive, not proactive dominance.",
-            "fr": "Les restrictions sur les exportations de terres rares sont un jeu de levier rationnel à long terme, gâché par le fait que c'est une réaction, pas une domination proactive.",
-            "es": "Las restricciones en exportaciones de tierras raras son un juego de apalancamiento racional a largo plazo, manchado por ser reactivo, no dominio proactivo.",
-            "de": "Beschränkungen bei Seltenerden-Exporten sind ein rationales langfristiges Druckmittel, beeinträchtigt dadurch, dass es reaktiv statt proaktive Dominanz ist."
+            "en": "Record-low bond yields signal economic stagnation fears; structural problems masked by short-term policy tweaks.",
+            "fr": "Les rendements obligataires records bas signalent les craintes de stagnation économique ; problèmes structurels masqués par des ajustements politiques à court terme.",
+            "es": "Los rendimientos de bonos récord bajos señalan miedos de estancamiento económico ; problemas estructurales enmascarados por ajustes de políticas a corto plazo.",
+            "de": "Rekorddniedrige Anleiherenditen signalisieren wirtschaftliche Stagnationsängste ; Strukturprobleme durch kurzfristige politische Anpassungen verschleiert."
           }
         }
       ],
@@ -831,8 +850,8 @@
         "SPECTACLE": 100,
         "PUBLIC": 100,
         "KNOW": 87,
-        "CRIT": 100,
-        "FUTURE": 42
+        "CRIT": 97,
+        "FUTURE": 45
       }
     },
     {
@@ -840,105 +859,86 @@
       "name": "Italy",
       "flag": "🇮🇹",
       "continent": "Europe",
-      "score": 72,
+      "score": 71,
       "trend": -1,
-      "gdp_adjusted": 68,
+      "gdp_adjusted": 67,
       "headline": {
-        "en": "Italy's opposition unites while Meloni's longest government bends but holds.",
-        "fr": "L'opposition italienne s'unit tandis que le gouvernement de Meloni, le plus long de son histoire, vacille mais tient bon.",
-        "es": "La oposición italiana se une mientras el gobierno más duradero de Meloni se tambalea pero aguanta.",
-        "de": "Italiens Opposition eint sich, während Melonis längste Regierung wackelt, aber hält."
+        "en": "Italy's opposition unites while Meloni's budget sails through, democracy works, even at 72.",
+        "fr": "L'opposition italienne s'unit tandis que le budget de Meloni passe sans accroc, la démocratie fonctionne, même à 72 ans.",
+        "es": "La oposición italiana se une mientras el presupuesto de Meloni se aprueba sin contratiempos, la democracia funciona, aunque sea a los 72 años.",
+        "de": "Italiens Opposition eint sich, während Melonis Budget durchrauscht, Demokratie funktioniert, auch mit 72."
       },
       "why": {
-        "en": "Democratic competition works, but institutional longevity at 73/100 means the system is holding its breath.",
-        "fr": "La concurrence démocratique fonctionne, mais la longévité institutionnelle à 73/100 signifie que le système retient son souffle.",
-        "es": "La competencia democrática funciona, pero la longevidad institucional del 73/100 significa que el sistema contiene la respiración.",
-        "de": "Demokratischer Wettbewerb funktioniert, aber institutionelle Langlebigkeit von 73/100 bedeutet, dass das System den Atem anhält."
+        "en": "In a country flirting with authoritarianism, competitive elections and fiscal scrutiny still function; that's the floor, not the ceiling.",
+        "fr": "Dans un pays qui flirte avec l'autoritarisme, les élections concurrentielles et le contrôle fiscal continuent de marcher ; c'est le minimum, pas le maximum.",
+        "es": "En un país que coquetea con el autoritarismo, las elecciones competitivas y la vigilancia fiscal aún funcionan; eso es el suelo, no el techo.",
+        "de": "In einem Land, das mit Autoritarismus anbandelt, funktionieren Wahlbewerb und Fiskalkontrolle noch immer; das ist das Minimum, nicht das Maximum."
       },
       "articles": [
         {
           "title": {
-            "en": "Meloni government becomes longest-serving in postwar Italy",
-            "fr": "Le gouvernement Meloni devient le plus durable de l'Italie d'après-guerre",
-            "es": "El gobierno Meloni se convierte en el de más larga duración en la Italia de posguerra",
-            "de": "Meloni-Regierung wird zur längsten der Nachkriegs-Italien"
-          },
-          "source": "DW.com",
-          "date": "Dec 27, 2026",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeXhWbVZ4UzJtLVExRVdpV3dVckZWLXR4LUtiaUh3d1hCRC03ZTJmVnpsaFo2aWtkdUltT3l5aGhBcl9UMXZBbk9NS3diLUJzMV9fWFB5b3RKVDFTcnAyc2NodE5HcERQSjlacTZkS3BLYjUybENxaDY0Vy1IUW9pWDdoOEhWbjZGTVZ2akZfVTJoWnkxS0HSAZYBQVVfeXFMTzBPeTE2bzlJWXVLTWg3Q2N1WUZoV1U5cWFrcmJ1b2p3Ykp2Q3NONTNSME1NbjBUOG9pOHphWktWNkxrOTZoZ1YxZGNhcTFNaFJfMGwwUUVnY1hDVXFvR1d1SzIxY0lWb0hoTHU3Rl9sOUxXNVdiRVI0WWswLVhlMWFwdURmVXpGellsZ2RYX0hfWDEzT19R?oc=5",
-          "axis": "SPECTACLE",
-          "impact": 1,
-          "note": {
-            "en": "Longevity ≠ competence; Meloni's durability is partly spectacle-driven populism, not sober governance.",
-            "fr": "La longévité ≠ la compétence ; la durabilité de Meloni relève en partie du populisme spectaculaire, non d'une gouvernance sobre.",
-            "es": "Longevidad ≠ competencia; la durabilidad de Meloni es en parte populismo de espectáculo, no gobernanza seria.",
-            "de": "Langlebigkeit ≠ Kompetenz; Melonis Dauerhaftigkeit ist teilweise spektakelgetriebener Populismus, nicht nüchterne Regierungsführung."
-          }
-        },
-        {
-          "title": {
-            "en": "Italy government wins budget confidence vote after voter-friendly revisions",
-            "fr": "Le gouvernement italien remporte le vote de confiance budgétaire après des révisions favorables aux électeurs",
-            "es": "El gobierno italiano gana la votación de confianza presupuestaria tras revisiones favorables a los votantes",
-            "de": "Italienische Regierung gewinnt Vertrauensvotum zum Budget nach wählergünstigen Überarbeitungen"
-          },
-          "source": "Reuters",
-          "date": "Dec 21, 2026",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY3J0MUFqdFU3b1RHaThJQWpfX21nbFV6WnFVc2JMaVNHbnFPUFd3b2VaM19UNVFsVmpIU09pWEMxVjVJTEUtTGdfNFk0SFNNYXZLLWNyUzV0LVdydnZaUDFJZEVHR216Tk5KSE45T3pERThBLTkxbWxoRUhXT01xenhEVHlkWGRtUmhWZlpBNVpyU0V3dEFQSWlGSzhkbHlqOWhMNnhxNEQ5N2xfdWgwNS1ZR1M1OUFr?oc=5",
-          "axis": "PUBLIC",
-          "impact": -2,
-          "note": {
-            "en": "Budget confidence vote + 'voter-friendly revisions' shows government responsive to public, not just elites.",
-            "fr": "Vote de confiance budgétaire + 'révisions favorables aux électeurs' montre un gouvernement à l'écoute du public, pas juste des élites.",
-            "es": "Votación de confianza presupuestaria + 'revisiones favorables a los votantes' demuestra gobierno receptivo al público, no solo a las élites.",
-            "de": "Vertrauensvotum zum Budget + 'wählergünstige Überarbeitungen' zeigt Regierung responsiv gegenüber Volk, nicht nur Eliten."
-          }
-        },
-        {
-          "title": {
             "en": "Italy's opposition agrees common platform to challenge Meloni in 2027 election",
-            "fr": "L'opposition italienne s'accorde sur une plateforme commune pour affronter Meloni en 2027",
-            "es": "La oposición italiana se pone de acuerdo sobre una plataforma común para desafiar a Meloni en 2027",
-            "de": "Italiens Opposition einigt sich auf gemeinsames Programm zur Herausforderung Melonis 2027"
+            "fr": "L'opposition italienne s'accorde sur une plateforme commune pour défier Meloni aux élections de 2027",
+            "es": "La oposición italiana se pone de acuerdo en una plataforma común para desafiar a Meloni en las elecciones de 2027",
+            "de": "Italiens Opposition einigt sich auf gemeinsame Plattform zur Herausforderung Melonis bei der Wahl 2027"
           },
           "source": "Reuters",
           "date": "Dec 22, 2026",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeTNzVFZ4YlpNQ1JIVWVDRTNCajltZ1hhbHV6WTRiUTVIdzF1eUdyaWdST3dzOF9IZW16clZ0QllyY1hXYjBFLTBWV0JLSkYtbXFXRUlVeWhsTmxtS0RPVFFCcGVHVjA2enlvMTkxWXljdGlIZ1BUMmFxWnNmMXpHdkJtX0FiUEx2dV95OXpvUDVZZndBMlU1WDAzUFZxT3RNaG91SEJURDE3dXRGdkRvWE5uMnVvcGdBbDhPVg?oc=5",
           "axis": "CRIT",
-          "impact": -3,
+          "impact": -2,
           "note": {
-            "en": "Opposition uniting on common platform = functioning democracy, press freedom, contestation alive despite far-right rule.",
-            "fr": "L'opposition unie autour d'une plateforme commune = démocratie qui fonctionne, liberté de presse, contestation vivante malgré le règne d'extrême-droite.",
-            "es": "Oposición unida en una plataforma común = democracia funcionando, libertad de prensa, contestación viva pese al dominio de extrema derecha.",
-            "de": "Opposition geeint auf gemeinsames Programm = funktionierende Demokratie, Pressefreiheit, Contestation lebendig trotz Rechtsextremen-Herrschaft."
+            "en": "Opposition organizing a coherent challenge to Meloni signals press freedom and electoral pluralism still alive; a small but real restraint on power concentration.",
+            "fr": "L'opposition organise un défi cohérent à Meloni : la liberté de la presse et le pluralisme électoral survivent encore ; un petit frein bien réel à la concentration du pouvoir.",
+            "es": "La oposición organiza un desafío coherente a Meloni señala que la libertad de prensa y el pluralismo electoral siguen vivos; un freno pequeño pero real a la concentración de poder.",
+            "de": "Die Opposition organisiert eine kohärente Herausforderung gegen Meloni, Pressefreiheit und Wahlpluralismus sind noch am Leben; eine kleine, aber echte Bremse auf die Machtkonzentration."
+          }
+        },
+        {
+          "title": {
+            "en": "Meloni’s Budget Approved by Lower House as Italy Election Looms",
+            "fr": "Le budget de Meloni approuvé par la Chambre basse alors que les élections se profilent en Italie",
+            "es": "El presupuesto de Meloni aprobado por la Cámara Baja mientras se avecinan elecciones en Italia",
+            "de": "Melonis Budget von der Abgeordnetenkammer genehmigt, während Wahlen in Italien bevorstehen"
+          },
+          "source": "Bloomberg.com",
+          "date": "Dec 22, 2026",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTlJnZXlsYld6TURLNnFpNWhMVU9scjhtMnhiNlR6MURCdkdXaFo2czNPc0pHbzZCeW1iSkFOa2lBc3NnTmt0RWpFcVRhaVdZLWM2V3c1Z1JlUWZOZGl6Snh4MWRmQXFrbXFNOUdZQlNtVGljbW9nX29RZDkyTktGSW5zTWI5YUQteXlaN3BsVkFvUHlPcE4tb3Y4LVhWQktBc3FzelgtTjlOY2VoMkhObDB5MUk?oc=5",
+          "axis": "PUBLIC",
+          "impact": 1,
+          "note": {
+            "en": "Budget approved with elections looming suggests populist fiscal short-termism over long-term health; Meloni likely buying votes rather than fixing structural debt.",
+            "fr": "Un budget approuvé avec des élections en vue suggère du court-termisme fiscal populiste au lieu d'une santé à long terme ; Meloni achète probablement des votes plutôt que de résoudre la dette structurelle.",
+            "es": "Un presupuesto aprobado con elecciones a la vista sugiere populismo fiscal de corto plazo en lugar de salud a largo plazo; Meloni probablemente está comprando votos en lugar de arreglar la deuda estructural.",
+            "de": "Ein Budget, das mit anstehenden Wahlen genehmigt wird, deutet auf populistische Kurzfrist-Fiskalität statt langfristige Gesundheit hin; Meloni kauft wahrscheinlich Stimmen, statt Schuldenstrukturen zu beheben."
           }
         },
         {
           "title": {
             "en": "Could an exit tax end Italy’s position as a haven for the super-rich?",
-            "fr": "Un impôt de sortie pourrait-il mettre fin au statut de refuge italien pour les ultra-riches ?",
-            "es": "¿Podría un impuesto de salida acabar con la posición de Italia como refugio de los súper-ricos?",
-            "de": "Könnte eine Ausgangssteuer Italiens Position als Zufluchtsort für die Super-Reichen beenden?"
+            "fr": "Une taxe de départ pourrait-elle mettre fin à la position de l'Italie comme havre pour les ultra-riches ?",
+            "es": "¿Podría un impuesto de salida terminar con la posición de Italia como refugio para los súper ricos?",
+            "de": "Könnte eine Abgabesteuer Italiens Position als Zufluchtsort für die Superreichen beenden?"
           },
           "source": "The Guardian",
           "date": "Dec 25, 2026",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOGhnYXNGNDNta0RFZnFTYVZsUklBa3pIZzZ3R1huTmxXdU9GODVvX0tSalpfODZpVnVhaFRKZTZVN0JsSld5VE04a01Sc2JORmozb2NsZnJKUXctQURHUG0tMlN2elp6TmE2cVlZR05ESGVoZS1GZFNKNXRodmFBS1BSejNiR0VybE1CM2tITQ?oc=5",
           "axis": "PUBLIC",
-          "impact": -2,
+          "impact": -3,
           "note": {
-            "en": "Exit tax on super-rich signals pushback against oligarchic capture and wealth flight; redistributive instinct.",
-            "fr": "Impôt de sortie sur les ultra-riches signale une résistance contre la capture oligarchique et les fuites de capitaux ; instinct redistributif.",
-            "es": "Impuesto de salida para súper-ricos señala contrapeso contra captura oligárquica y fuga de capitales; instinto redistributivo.",
-            "de": "Ausgangssteuer auf Super-Reiche signalisiert Gegenwehr gegen oligarchische Vereinnahmung und Kapitalflucht; umverteilendes Instinkt."
+            "en": "Exit tax on the super-rich signals a rare moment of class-conscious regulation; wealthy country finally remembering its citizens matter more than billionaire tax havens.",
+            "fr": "Une taxe de départ sur les ultra-riches signale un rare moment de régulation consciente des classes ; un pays riche se souvient enfin que ses citoyens comptent plus que les paradis fiscaux des milliardaires.",
+            "es": "Un impuesto de salida a los súper ricos señala un raro momento de regulación consciente de clases; un país rico finalmente se acuerda de que sus ciudadanos importan más que los paraísos fiscales de los multimillonarios.",
+            "de": "Eine Abgabesteuer auf die Superreichen signalisiert einen seltenen Moment klassenbewusster Regulierung; ein wohlhabendes Land erinnert sich endlich daran, dass seine Bürger mehr zählen als Steueroasen für Milliardäre."
           }
         }
       ],
       "axes": {
         "SCI": 16,
         "SPECTACLE": 100,
-        "PUBLIC": 87,
+        "PUBLIC": 85,
         "KNOW": 68,
-        "CRIT": 95,
+        "CRIT": 93,
         "FUTURE": 65
       }
     },
@@ -948,65 +948,27 @@
       "flag": "🇦🇺",
       "continent": "Oceania",
       "score": 47,
-      "trend": 1,
+      "trend": 0,
       "gdp_adjusted": 45,
       "headline": {
-        "en": "Victoria tears up Indigenous treaty as cyberattacks blamed on 'criminals' instead of spies.",
-        "fr": "Victoria déchire le traité autochtone alors que les cyberattaques sont imputées à des « criminels » plutôt qu'à des espions.",
-        "es": "Victoria rasga el tratado indígena mientras ciberataques se culpan a 'criminales' en lugar de espías.",
-        "de": "Victoria reißt indigenen Vertrag auf, während Cyberangriffe \"Kriminellen\" statt Spionen die Schuld geben."
+        "en": "Australia's spooks blame 'opportunistic criminals' for cyberattacks; corporate watchdog goes dark.",
+        "fr": "Les espions australiens accusent les « criminels opportunistes » ; le gendarme des sociétés s'éteint.",
+        "es": "Los espías australianos culpan a los 'criminales oportunistas' de los ciberataques; el perro guardián corporativo se apaga.",
+        "de": "Australiens Geheimagenten schieben 'opportunistische Kriminelle' vor; Unternehmenshüter geht offline."
       },
       "why": {
-        "en": "Domestic democratic backsliding meets convenient threat-minimization: pick your poison, Australia's got both.",
-        "fr": "Recul démocratique intérieur rencontre minimisation de menace bien opportune : prenez votre poison, l'Australie a les deux.",
-        "es": "Retroceso democrático interno se encuentra con minimización de amenazas bien oportuna: elige tu veneno, Australia tiene ambos.",
-        "de": "Demokratischer Rückgang im Inland trifft opportune Bedrohungsbagatellisierung: Such dir dein Gift aus, Australien hat beides."
+        "en": "Instead of confronting state-sponsored hacking with teeth, the government deflates the threat, then watches infrastructure crumble while ASIC shuts down to manage the same risk.",
+        "fr": "Au lieu de confronter le piratage parrainé par l'État avec fermeté, le gouvernement dégonfle la menace, puis regarde les infrastructures s'effondrer pendant qu'ASIC ferme boutique pour gérer le même risque.",
+        "es": "En lugar de enfrentar el pirateo patrocinado por el Estado con firmeza, el gobierno desinfla la amenaza, luego ve colapsar las infraestructuras mientras ASIC se cierra para manejar el mismo riesgo.",
+        "de": "Statt staatlich gesponserte Hacker entschlossen zu bekämpfen, beschönigt die Regierung die Bedrohung, und schaut zu, wie Infrastrukturen zusammenbrechen, während ASIC dichtmacht, um das gleiche Risiko zu bewältigen."
       },
       "articles": [
-        {
-          "title": {
-            "en": "Thousands protest state's plan to scrap Australia's only treaty with Aboriginal people",
-            "fr": "Des milliers de manifestants s'opposent au plan de l'État d'abandonner le seul traité de l'Australie avec les peuples autochtones",
-            "es": "Miles de manifestantes se oponen al plan del Estado de abandonar el único tratado de Australia con pueblos aborígenes",
-            "de": "Tausende protestieren gegen Pläne des Staates, Australiens einzigen Vertrag mit Ureinwohnern zu kündigen"
-          },
-          "source": "BBC",
-          "date": "Dec 21, 2026",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1va3ExYTY5TTVQZEtZUWM1OHFlYmxXRlE4LWdydUZUaXQxa3RweTZXTktNZkJYckRZUFlWOUlWd2VRRkEwdWV4UjZFYkhwTlhsSUl6STJKdVVoSVE?oc=5",
-          "axis": "PUBLIC",
-          "impact": 4,
-          "note": {
-            "en": "Scrapping Australia's only treaty with Aboriginal people is corporate-capture-lite: eroding democratic guardrails for political/economic convenience.",
-            "fr": "Abandonner le seul traité de l'Australie avec les peuples autochtones, c'est de la capture corporate light : éroder les garde-fous démocratiques pour commodité politique/économique.",
-            "es": "Abandonar el único tratado de Australia con pueblos aborígenes es captura corporativa light: erosionar salvaguardas democráticas por conveniencia política/económica.",
-            "de": "Australiens einzigen Vertrag mit Ureinwohnern zu kündigen ist Corporate-Capture-lite: demokratische Schutzmaßnahmen für politische/wirtschaftliche Bequemlichkeit untergraben."
-          }
-        },
-        {
-          "title": {
-            "en": "Australia: New Victorian government presents anti-democratic bills amid broad social opposition",
-            "fr": "Australie : Le nouveau gouvernement victorien présente des projets de loi antidémocratiques face à une large opposition sociale",
-            "es": "Australia: El nuevo gobierno victoriano presenta proyectos de ley antidemocrática frente a amplia oposición social",
-            "de": "Australien: Neue viktorianische Regierung bringt antidemokratische Gesetze trotz breiter sozialer Opposition vor"
-          },
-          "source": "World Socialist Web Site",
-          "date": "Dec 24, 2026",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jMG1lVnhOTXhXTlpRenFocS05WlYxbm1SckFIdTlLWFRYSmdwbXBCdVIwUC1oTEl3NzBaUDFKUlFOZlB5NV9oUDl4ZmN4akpudzJZZG9ZX2RXYUVoVnJXamNOcXRnWVJq?oc=5",
-          "axis": "SPECTACLE",
-          "impact": 3,
-          "note": {
-            "en": "Anti-democratic bills amid 'broad social opposition' is governance by strongman theatrics, not reasoned debate.",
-            "fr": "Des projets de loi antidémocratiques face à une « large opposition sociale », c'est gouverner par du théâtre autoritaire, pas par un débat raisonné.",
-            "es": "Proyectos de ley antidemocrática frente a 'amplia oposición social' es gobernar con teatro autoritario, no con debate razonado.",
-            "de": "Antidemokratische Gesetze trotz 'breiter sozialer Opposition' ist Herrschaft durch Starkemann-Theater, nicht durch vernünftige Debatte."
-          }
-        },
         {
           "title": {
             "en": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
             "fr": "L'Australie affirme que des groupes criminels, et non des acteurs étatiques, sont derrière une vague de cyberattaques",
             "es": "Australia dice que grupos criminales, no actores estatales, están detrás de una ola de ciberataques",
-            "de": "Australien sagt, Kriminelle, nicht Staatsbehörden, stecken hinter einer Welle von Cyberangriffen"
+            "de": "Australien erklärt Kriminellengruppen, nicht Staatsakteure, für verantwortlich für eine Welle von Cyberattacken"
           },
           "source": "NPR",
           "date": "Dec 22, 2026",
@@ -1014,18 +976,37 @@
           "axis": "CRIT",
           "impact": 2,
           "note": {
-            "en": "Calling cyberattacks 'opportunistic criminals' (not state actors) may be accurate, but the spin sounds like convenient threat-downplaying when vigilance is warranted.",
-            "fr": "Qualifier les cyberattaques de « criminels opportunistes » (pas d'acteurs étatiques) peut être exact, mais le spin ressemble à une minimisation de menace bien pratique quand la vigilance s'impose.",
-            "es": "Llamar a los ciberataques 'criminales oportunistas' (no actores estatales) puede ser exacto, pero el discurso suena a minimización conveniente de amenazas cuando la vigilancia es necesaria.",
-            "de": "Cyberangriffe als 'opportunistische Kriminelle' (nicht Staatsbehörden) zu bezeichnen kann stimmen, aber der Spin klingt nach bequemer Bedrohungsbagatellisierung, wenn Wachsamkeit geboten ist."
+            "en": "Downplaying cyberattack severity (state→'opportunistic criminals') weakens public alertness and institutional response credibility.",
+            "fr": "Minimiser la gravité des cyberattaques (État→« criminels opportunistes ») affaiblit la vigilance publique et la crédibilité de la réponse institutionnelle.",
+            "es": "Minimizar la gravedad de los ciberataques (Estado→'criminales oportunistas') debilita la alerta pública y la credibilidad de la respuesta institucional.",
+            "de": "Die Schwere von Cyberattacken zu verharmlosen (Staat→'opportunistische Kriminelle') schwächt die öffentliche Wachsamkeit und die Glaubwürdigkeit institutioneller Reaktionen."
+          }
+        },
+        {
+          "title": {
+            "en": "Australia Corporate Watchdog Halts Online Services on Cyber Risk",
+            "fr": "Le gendarme australien des sociétés suspend ses services en ligne en raison d'un risque cybernétique",
+            "es": "Perro guardián corporativo australiano detiene servicios en línea por riesgo cibernético",
+            "de": "Australischer Unternehmenshüter stellt Online-Dienste wegen Cyberrisiko ein"
+          },
+          "source": "Bloomberg.com",
+          "date": "Dec 23, 2026",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPV0NOVE9KLTBqTl9ycUQ3M1c1RE93b1lNWUxlcTlFVm1MR09ORjdTZ0ZjNTBUb1VRU3dRVUZvVVpfQjgzQmpJVXJWdzkybldDdUFsVWVFNF9SVXZLVnZJRlo0bUhKYzBPYk5DMmF4WU5EeWhFd3c5TUhsZjc2TXctRGVBaThtRDZXUlBZbjBMQlEyOTZOMEY4Z004SUhqbkF3QlBmOG1ncnVjZ0paby1NS3ptQjVSb1YtVGw2VjJyTVBQaW9CY3ZPVzBEcDhtSXg0QkhoeA?oc=5",
+          "axis": "PUBLIC",
+          "impact": 1,
+          "note": {
+            "en": "Corporate watchdog offline on cyber risk is competent damage control, but signals infrastructure fragility and reactive governance.",
+            "fr": "Le gendarme des sociétés hors ligne pour risque cyber est une gestion des dégâts compétente, mais signale la fragilité des infrastructures et une gouvernance réactive.",
+            "es": "El perro guardián corporativo desconectado por riesgo cibernético es control de daños competente, pero señala fragilidad de infraestructura y gobernanza reactiva.",
+            "de": "Der Unternehmenshüter offline wegen Cyberrisiko ist kompetente Schadenskontrolle, signalisiert aber Infrastrukturfragilität und reaktive Governance."
           }
         },
         {
           "title": {
             "en": "Australia's central bank says policy needs to stay restrictive for a time",
-            "fr": "La banque centrale australienne dit que la politique doit rester restrictive pendant un temps",
+            "fr": "La banque centrale australienne dit que la politique doit rester restrictive un certain temps",
             "es": "El banco central de Australia dice que la política debe mantenerse restrictiva por un tiempo",
-            "de": "Australiens Zentralbank sagt, Politik müsse eine Zeit lang restriktiv bleiben"
+            "de": "Australiens Zentralbank sagt, die Politik müsse noch eine Weile restriktiv bleiben"
           },
           "source": "Reuters",
           "date": "Dec 22, 2026",
@@ -1033,20 +1014,39 @@
           "axis": "FUTURE",
           "impact": -2,
           "note": {
-            "en": "Central bank holding restrictive policy despite inflation headwinds shows grown-up long-term thinking over populist rate-cut demands.",
-            "fr": "La banque centrale maintient une politique restrictive malgré les turbulences inflationnistes montre une réflexion long terme responsable face aux demandes populistes de baisse de taux.",
-            "es": "El banco central mantiene política restrictiva a pesar de turbulencias inflacionarias muestra pensamiento responsable a largo plazo frente a demandas populistas de recortes de tasas.",
-            "de": "Zentralbank hält restriktive Politik trotz Inflationswirren zeigt reifes langfristiges Denken statt populistischer Zinssenkungs-Forderungen."
+            "en": "RBA maintaining restrictive policy despite economic headwinds shows restraint and long-term inflation focus, boring, sensible, unsexy.",
+            "fr": "La RBA maintenant une politique restrictive malgré les turbulences économiques montre de la retenue et une focalisation inflation à long terme, barbant, sensé, pas sexy.",
+            "es": "El RBA manteniendo política restrictiva a pesar de turbulencias económicas muestra templanza y enfoque inflacionario a largo plazo, aburrido, sensato, poco sexy.",
+            "de": "RBA hält trotz wirtschaftlicher Turbulenzen an restriktiver Politik fest, zeigt Zurückhaltung und langfristigen Inflationsfokus, langweilig, vernünftig, unsexy."
+          }
+        },
+        {
+          "title": {
+            "en": "Australia: New Victorian government presents anti-democratic bills amid broad social opposition",
+            "fr": "Australie : Le nouveau gouvernement victorien présente des projets de loi antidémocratiques face à une large opposition sociale",
+            "es": "Australia: El nuevo gobierno victoriano presenta proyectos antidemocrático ante amplia oposición social",
+            "de": "Australien: Neue viktorianische Regierung präsentiert antidemokratische Gesetzentwürfe gegen breite gesellschaftliche Opposition"
+          },
+          "source": "World Socialist Web Site",
+          "date": "Dec 24, 2026",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jMG1lVnhOTXhXTlpRenFocS05WlYxbm1SckFIdTlLWFRYSmdwbXBCdVIwUC1oTEl3NzBaUDFKUlFOZlB5NV9oUDl4ZmN4akpudzJZZG9ZX2RXYUVoVnJXamNOcXRnWVJq?oc=5",
+          "axis": "SPECTACLE",
+          "impact": 3,
+          "note": {
+            "en": "New Victorian government pushing anti-democratic bills against public opposition is authoritarian theater, not substantive governance.",
+            "fr": "Le nouveau gouvernement victorien poussant des projets de loi antidémocratiques contre l'opposition publique, c'est du théâtre autoritaire, pas de la gouvernance substantielle.",
+            "es": "El nuevo gobierno victoriano impulsando proyectos antidemocrático contra la oposición pública es teatro autoritario, no gobernanza sustancial.",
+            "de": "Neue viktorianische Regierung, die antidemokratische Gesetzentwürfe gegen öffentliche Opposition durchdrückt, ist autoritäres Theater, keine substantielle Governance."
           }
         }
       ],
       "axes": {
         "SCI": 32,
         "SPECTACLE": 100,
-        "PUBLIC": 33,
+        "PUBLIC": 34,
         "KNOW": 21,
-        "CRIT": 60,
-        "FUTURE": 16
+        "CRIT": 62,
+        "FUTURE": 14
       }
     },
     {
@@ -1058,99 +1058,99 @@
       "trend": 0,
       "gdp_adjusted": 71,
       "headline": {
-        "en": "Germany's centrist firewall against the far right is visibly crumbling.",
-        "fr": "Le barrage centriste allemand contre l'extrême droite s'effondre visiblement.",
-        "es": "El cortafuegos centrista de Alemania contra la extrema derecha se está desmoronando visiblemente.",
-        "de": "Deutschlands zentrische Brandmauer gegen die extreme Rechte bröckelt sichtbar."
+        "en": "Germany's firewall cracks as far-right gains, Merz blocks ban study.",
+        "fr": "Le mur de protection allemand s'effrite face à la montée de l'extrême droite, Merz bloque l'étude d'une interdiction.",
+        "es": "El cortafuego alemán se agrieta con el auge de la extrema derecha, Merz bloquea el estudio de la prohibición.",
+        "de": "Deutschlands Schutzwall gegen Rechtsextremismus bröckelt, Merz blockiert Verbotstudie."
       },
       "why": {
-        "en": "Friedrich Merz rejects study groups on banning the AfD even as the party surges; institutional guardrails are being abandoned in real time.",
-        "fr": "Friedrich Merz rejette les groupes de travail sur l'interdiction de l'AfD alors que le parti monte en puissance ; les garde-fous institutionnels sont abandonnés en temps réel.",
-        "es": "Friedrich Merz rechaza grupos de estudio sobre la prohibición de la AfD incluso cuando el partido se dispara; los barrotes institucionales se abandonan en tiempo real.",
-        "de": "Friedrich Merz lehnt Arbeitsgruppen zum Verbot der AfD ab, während die Partei an Kraft gewinnt; institutionelle Schutzschranken werden in Echtzeit aufgegeben."
+        "en": "A democracy that won't even *study* banning fascists is one that's given up defending itself, the ultimate spectacle of institutional surrender.",
+        "fr": "Une démocratie qui refuse même d'*étudier* l'interdiction des fascistes est une démocratie qui a renoncé à se défendre, le spectacle ultime de la reddition institutionnelle.",
+        "es": "Una democracia que ni siquiera *estudia* la prohibición de fascistas es una que se ha rendido a sí misma, el espectáculo definitivo de la capitulación institucional.",
+        "de": "Eine Demokratie, die nicht einmal eine *Studie* zum Verbot von Faschisten in Betracht zieht, ist eine, die sich selbst aufgegeben hat, das ultimative Schauspiel institutioneller Kapitulation."
       },
       "articles": [
         {
           "title": {
-            "en": "Germany's Merz rejects study group on banning far-right AfD",
-            "fr": "Merz rejette un groupe d'étude sur l'interdiction de l'AfD d'extrême droite",
-            "es": "Merz rechaza grupo de estudio para prohibir a la AfD de extrema derecha",
-            "de": "Merz lehnt Arbeitsgruppe zum Verbot der rechtsextremen AfD ab"
-          },
-          "source": "Courthouse News",
-          "date": "Dec 22, 2026",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM0FTUzJEb29ldkliNHFudHVrdGJhTDgyY1dzc0xvbFRZc1FLcDdjNzlHWFphMmpIa0RZVmNtd2QweWZsSmZpcDNWQXo0dFVRN29WbVVSU2N3TjBUYUdHdUctY2FOVnZlUEFweHNXcW13TFhEMGgzU1VTd3lFWWtYMW5uQjByQTBjRXJPUktqLXZFd0E?oc=5",
-          "axis": "CRIT",
-          "impact": 4,
-          "note": {
-            "en": "Rejecting formal anti-extremist measures signals capitulation to normalization; democracy erodes fastest when elites stop defending it.",
-            "fr": "Rejeter les mesures anti-extrémistes formelles signale une capitulation face à la normalisation ; la démocratie s'érode le plus vite quand les élites cessent de la défendre.",
-            "es": "Rechazar medidas formales anti-extremistas señala capitulación ante la normalización; la democracia se erosiona más rápido cuando las élites dejan de defenderla.",
-            "de": "Formale Anti-Extremismus-Maßnahmen abzulehnen signalisiert Kapitulation vor Normalisierung; Demokratie erodiert am schnellsten, wenn Eliten ihre Verteidigung aufgeben."
-          }
-        },
-        {
-          "title": {
-            "en": "How Germany’s far-right party is winning power",
-            "fr": "Comment le parti d'extrême droite allemand gagne du pouvoir",
-            "es": "Cómo el partido de extrema derecha alemán gana poder",
-            "de": "Wie Deutschlands rechtsextreme Partei an Macht gewinnt"
-          },
-          "source": "Vox",
-          "date": "Dec 26, 2026",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zV1FXcXlYbXZveU5LRDBUVEdxanhQQVdNbnpyWVdiY1l0UURpejJTaWVTNXBCVy1sMnhPRE1jZUFIZ3U1V0dHZjBNTDlCS2JsTWc5Z0xka0JnUGRIMGRTdzYySlQ0Y1pRNGY1V0Z2RVl2ZGw3dmxkMUlSWmdzZw?oc=5",
-          "axis": "SPECTACLE",
-          "impact": 3,
-          "note": {
-            "en": "Far-right 'winning power' via media oxygen and spectacle rather than earned governance; the film's strongman playbook is working.",
-            "fr": "L'extrême droite « gagne du pouvoir » via l'oxygène médiatique et le spectacle plutôt que par une gouvernance légitime ; le scénario du strongman fonctionne à merveille.",
-            "es": "La extrema derecha 'ganando poder' por oxígeno mediático y espectáculo en lugar de gobernanza legítima; el manual del hombre fuerte está funcionando de maravilla.",
-            "de": "Rechtsextremisten gewinnen Macht durch Medienrummel und Spektakel statt legitimer Regierungsführung; das Strongman-Drehbuch funktioniert bestens."
-          }
-        },
-        {
-          "title": {
-            "en": "Germany's civil society alliance takes on the far right",
-            "fr": "L'alliance de la société civile allemande s'attaque à l'extrême droite",
-            "es": "La alianza de la sociedad civil alemana se enfrenta a la extrema derecha",
-            "de": "Deutschlands Zivilgesellschaft kämpft gegen die extreme Rechte"
-          },
-          "source": "DW.com",
-          "date": "Dec 26, 2026",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZFpDbkpDemNRR2xGclVMYnVpUVBTY1Nfa1llUUJIaFdBd3UzWW11U2habXZfU0gyalJEeWlRLWFkV0ttY2k5SjFGd2hRM2phTHFoMGN1dzJZRzdNajJ4X2pyRHBLTDJNeFM3ejRBbG1Gc0ZWNFBqd0M2cXVhQUJ0NTVDdWJUa0ZEbWtENy1JOETSAZABQVVfeXFMUFY2RTNaT1pzR0NLWE1kYkJsZVhudEdYMmpHYV93S3NzQnM2R1I5Q2t3cXhVSjN2TWo1NGEtdkY5WWo3TDVDT1h4amFCNEVlUUpjUmhhZzdzUHpVWWdrOF85amdkOHBtSm5rTEFJMDdVbXFOYVRXV2FMeW00eHpmeVRxWUdrMjlBMlFsYlFIQ2pj?oc=5",
-          "axis": "PUBLIC",
-          "impact": -2,
-          "note": {
-            "en": "Civil society mobilizing against extremism is the immune system fighting back; rare good-faith institutional pushback.",
-            "fr": "La société civile se mobilise contre l'extrémisme, c'est le système immunitaire qui contre-attaque ; rare riposte institutionnelle de bonne foi.",
-            "es": "La sociedad civil movilizándose contra el extremismo es el sistema inmunológico contraatacando; rara respuesta institucional de buena fe.",
-            "de": "Zivilgesellschaft gegen Extremismus mobilisiert ist das Immunsystem, das zurückschlägt; seltene institutionelle Gegenwehr in gutem Glauben."
-          }
-        },
-        {
-          "title": {
             "en": "Germany’s Firewall Against the Far Right Is Beginning to Crumble",
-            "fr": "Le barrage allemand contre l'extrême droite commence à s'effondrer",
-            "es": "El cortafuegos de Alemania contra la extrema derecha comienza a desmoronarse",
-            "de": "Deutschlands Brandmauer gegen die extreme Rechte beginnt zu bröckeln"
+            "fr": "Le rempart allemand contre l'extrême droite commence à s'écrouler",
+            "es": "El muro alemán contra la extrema derecha comienza a derrumbarse",
+            "de": "Deutschlands Damm gegen die Rechtsextremen beginnt zu bröckeln"
           },
           "source": "WSJ",
           "date": "Dec 22, 2026",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd1Z6YWZSM05uOUVBVHZ1cFM4blJFbjFnNngzX3htLXBXbWZiVkNremIzVTB6NEs0MGlkclpIV3ZlUlpXSVY4ODNnXzI2eXVjSDV5LTBMdEZQUk9iTldNV0dJQm9PYUgwVG9xOGZQVTV1eXR1N0xYN1NfaXFiTFlWMUowSDMwcHZ0cDJRUzczTERDNjc0cTRET0F3bldScDlpUTNRQlFIOG0?oc=5",
-          "axis": "CRIT",
+          "axis": "SPECTACLE",
           "impact": 4,
           "note": {
-            "en": "When firewall metaphors appear in major outlets, the structural collapse is already visible; democracy losing its antibodies.",
-            "fr": "Quand les métaphores de barrage apparaissent dans les grands médias, l'effondrement structurel est déjà visible ; la démocratie perd ses anticorps.",
-            "es": "Cuando las metáforas de cortafuegos aparecen en grandes medios, el colapso estructural ya es visible; la democracia pierde sus anticuerpos.",
-            "de": "Wenn Brandmauer-Metaphern in Leitmedien auftauchen, ist der Strukturzusammenbruch bereits sichtbar; die Demokratie verliert ihre Abwehrkräfte."
+            "en": "Merz rejecting a study on banning the AfD is pure theater: look strong by refusing to even examine the toolkit democracy provides.",
+            "fr": "Merz rejetant une étude sur l'interdiction de l'AfD, c'est du pur théâtre : paraître fort en refusant même d'examiner la boîte à outils que la démocratie fournit.",
+            "es": "Merz rechazando un estudio sobre la prohibición de la AfD es puro teatro: parecer fuerte rehusándose incluso a examinar el arsenal que la democracia proporciona.",
+            "de": "Merz lehnt eine Studie zum Verbot der AfD ab, reines Theater: stark wirken, indem man nicht einmal das Werkzeugset untersucht, das die Demokratie bietet."
+          }
+        },
+        {
+          "title": {
+            "en": "In the lands of Hitler, Mussolini and Franco, the far right is rising again",
+            "fr": "Aux terres de Hitler, Mussolini et Franco, l'extrême droite revient en force",
+            "es": "En las tierras de Hitler, Mussolini y Franco, la extrema derecha vuelve a ascender",
+            "de": "In den Landen von Hitler, Mussolini und Franco steigt die extreme Rechte wieder auf"
+          },
+          "source": "PBS",
+          "date": "Dec 22, 2026",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNmhjSFVYR2J1YTdJcDRONUs3S2NuQ25BLVpKY29XZ2laSEFhWmsxUW9TSS11VXB1OVRudVZTaFBTUDkyUktwbFNiUFM3Vk1vczlYV0JEZmtBMm5STWJWLVUtT2NnZWxCR1BzOG9paEJVODZWNEZoWkJyTnBncDhza0IyMjdwWGpVRm5PbDlDeFdNQ01LM0FaU2ZwUnAybWp6YVp6T2w0bVRwU0lm?oc=5",
+          "axis": "CRIT",
+          "impact": 3,
+          "note": {
+            "en": "Far-right resurgence across Europe signals a cascade failure of post-war guardrails; Germany's weary acceptance of this climb is damning.",
+            "fr": "La résurgence de l'extrême droite partout en Europe signale une défaillance en cascade des garde-fous de l'après-guerre ; l'acceptation lasse de cette montée par l'Allemagne est accablante.",
+            "es": "El resurgimiento de la extrema derecha en toda Europa señala un fallo en cascada de los salvaguardas de la posguerra; la aceptación cansada de esta escalada por parte de Alemania es condenatoria.",
+            "de": "Das Wiederaufleben der Rechtsextremen in ganz Europa signalisiert ein Kaskadenversagen der Nachkriegs-Schutzvorrichtungen; Deutschlands müde Akzeptanz dieses Aufstiegs ist verdammend."
+          }
+        },
+        {
+          "title": {
+            "en": "Germany is seeking to buy Urenco stake from utilities",
+            "fr": "L'Allemagne cherche à acquérir une participation dans Urenco auprès des services publics",
+            "es": "Alemania busca comprar participación de Urenco a los servicios públicos",
+            "de": "Deutschland versucht, eine Urenco-Beteiligung von Versorgungsunternehmen zu erwerben"
+          },
+          "source": "International Panel on Fissile Materials",
+          "date": "Dec 27, 2026",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5CV0JBUC12cTgtbWx5VktPemN0UkhlTDJ0S2Q4dkFhMF9LaEJUZkkxY211VXJRM0JGUGpVcHh4aDhNWFZGSHlKZ1YtTVNuV0p1ekRadmhGNlJiLXVVNU1VTURFTUlFbzlRR1BPeGo0ZWVfYXhZVVljYlpFanc?oc=5",
+          "axis": "FUTURE",
+          "impact": -2,
+          "note": {
+            "en": "Securing uranium fuel assets is sober long-term energy planning, nuclear beats coal and gas, a rare competent move in the noise.",
+            "fr": "Sécuriser les actifs du combustible uranifère, c'est une planification énergétique à long terme sensée, le nucléaire vaut mieux que le charbon et le gaz, une rare décision compétente dans le chaos.",
+            "es": "Asegurar activos de combustible de uranio es una planificación energética sensata a largo plazo, la nuclear supera al carbón y gas, una medida rara de competencia en el caos.",
+            "de": "Die Sicherung von Uranbrennstoffvermögenswerten ist nüchterne Energieplanung auf lange Sicht, Kernkraft schlägt Kohle und Gas, eine seltene kompetente Maßnahme im Lärm."
+          }
+        },
+        {
+          "title": {
+            "en": "Germany news: Arms exports hit record high in 2026",
+            "fr": "Actualité allemande : les exportations d'armes atteignent un record en 2026",
+            "es": "Noticias de Alemania: las exportaciones de armas alcanzan un récord en 2026",
+            "de": "Deutschland-News: Rüstungsexporte erreichen 2026 Rekord"
+          },
+          "source": "DW.com",
+          "date": "Dec 28, 2026",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaTUzXzl3cDhGc1RycXJjMXdPTUZ3cGhkRkFFZk9SQmV5NEh1TXltY1otRzlYWERnNHJhcFoxeHctaFZmcEhROHVHSTZRRTc0SDBJTVpDRGQ4UUZ4VUZLR0lxclN4cWtDNW1WM3ZqSWxJWVZGVkJKLXZ5VFdfOEFybDZGaERNczVGRFVkNVBB?oc=5",
+          "axis": "PUBLIC",
+          "impact": 2,
+          "note": {
+            "en": "Record arms exports sound profitable but erode trust that Berlin thinks beyond quarterly balance sheets and regional stability.",
+            "fr": "Les exportations d'armes record semblent rentables mais rongent la confiance que Berlin réfléchit au-delà des bilans trimestriels et de la stabilité régionale.",
+            "es": "Las exportaciones de armas récord suenan rentables pero erosionan la confianza de que Berlín piense más allá de los balances trimestrales y la estabilidad regional.",
+            "de": "Rekordrüstungsexporte klingen profitabel, untergraben aber das Vertrauen, dass Berlin über Quartalsbilanzen und regionale Stabilität hinausdenkt."
           }
         }
       ],
       "axes": {
         "SCI": 0,
         "SPECTACLE": 100,
-        "PUBLIC": 77,
+        "PUBLIC": 79,
         "KNOW": 62,
         "CRIT": 100,
         "FUTURE": 0
@@ -1161,28 +1161,28 @@
       "name": "Japan",
       "flag": "🇯🇵",
       "continent": "Asia",
-      "score": 46,
-      "trend": 0,
-      "gdp_adjusted": 44,
+      "score": 47,
+      "trend": 1,
+      "gdp_adjusted": 45,
       "headline": {
-        "en": "Japan admits military abuse coverup while ramping defense spending and soldier deaths.",
-        "fr": "Le Japon admet un dissimulation d'abus militaires tout en gonflant le budget de défense et les morts de soldats.",
-        "es": "Japón admite encubrimiento de abuso militar mientras aumenta gasto en defensa y muertes de soldados.",
-        "de": "Japan gibt Vertuschung von Militärmissbrauch zu, während es Verteidigungsausgaben und Soldatentodesfälle hochfährt."
+        "en": "Japan's defense spending soars while scandals plague defense & education ministries.",
+        "fr": "Les dépenses de défense du Japon s'envolent tandis que les scandales ravagent les ministères de la Défense et de l'Éducation.",
+        "es": "El gasto de defensa de Japón se dispara mientras los escándalos asolan los ministerios de Defensa y Educación.",
+        "de": "Japans Verteidigungsausgaben schießen in die Höhe, während Skandale die Verteidigungs- und Bildungsministerien heimsuchen."
       },
       "why": {
-        "en": "Competent security policy meets institutional rot: big budget decisions without accountability for the bodies already piling up.",
-        "fr": "Une politique sécuritaire compétente rencontre la pourriture institutionnelle : des décisions budgétaires massives sans responsabilité pour les cadavres qui s'accumulent.",
-        "es": "Política de seguridad competente se encuentra con podredumbre institucional: decisiones presupuestarias masivas sin responsabilidad por los cadáveres que se acumulan.",
-        "de": "Kompetente Sicherheitspolitik trifft auf institutionelle Fäulnis: massive Budgetentscheidungen ohne Rechenschaftspflicht für die sich häufenden Leichen."
+        "en": "Big military budgets look decisive, but cover up institutional rot: soldier deaths, athlete abuse, and cabinet resignations suggest competence theatre masking real dysfunction.",
+        "fr": "Les gros budgets militaires font décisif, mais camouflent la pourriture institutionnelle : décès de soldats, abus d'athlètes et démissions ministérielles suggèrent du théâtre de compétence masquant un vrai dysfonctionnement.",
+        "es": "Los grandes presupuestos militares parecen decisivos, pero encubren putrefacción institucional: muertes de soldados, abuso de atletas y renuncias ministeriales sugieren teatro de competencia enmascarando disfunción real.",
+        "de": "Große Militärbudgets wirken entscheidungsfreudig, aber verbergen institutionelle Fäulnis: Soldatentode, Athletenmissbrauch und Ministerrücktritte deuten auf Kompetenztheater hin, das echte Funktionsstörungen verschleiert."
       },
       "articles": [
         {
           "title": {
             "en": "Japan's defence minister admits failures over soldier's death",
-            "fr": "Le ministre japonais de la défense admet les défaillances suite au décès d'un soldat",
-            "es": "El ministro de defensa de Japón admite fallos tras la muerte de un soldado",
-            "de": "Japans Verteidigungsminister gibt Versäumnisse beim Tod eines Soldaten zu"
+            "fr": "Le ministre de la Défense du Japon admet les défaillances suite au décès d'un soldat",
+            "es": "El ministro de Defensa de Japón admite fallos tras la muerte de un soldado",
+            "de": "Japans Verteidigungsminister gibt Versäumnisse nach Soldatentod zu"
           },
           "source": "BBC",
           "date": "Dec 26, 2026",
@@ -1190,18 +1190,37 @@
           "axis": "SPECTACLE",
           "impact": 2,
           "note": {
-            "en": "Death of a soldier swept under institutional rug, then reactive admission, governance by scandal, not prevention.",
-            "fr": "Le décès d'un soldat étouffé sous le tapis institutionnel, puis admission réactive, une gouvernance par scandale, non par prévention.",
-            "es": "La muerte de un soldado barrida bajo la alfombra institucional, luego admisión reactiva, gobernanza por escándalo, no por prevención.",
-            "de": "Der Tod eines Soldaten unter den Teppich der Institution gekehrt, dann reaktive Zugeständnis, Regierungsführung durch Skandal, nicht durch Prävention."
+            "en": "Ministers 'admit failures' after soldier death; reactive damage control beats denialism, but scandal itself signals institutional negligence.",
+            "fr": "Les ministres 'reconnaissent les défaillances' après le décès d'un soldat ; la gestion réactive des dégâts bat le déni, mais le scandale lui-même signale la négligence institutionnelle.",
+            "es": "Los ministros 'reconocen fallos' tras la muerte de un soldado; el control reactivo de daños vence al negacionismo, pero el escándalo mismo señala negligencia institucional.",
+            "de": "Minister 'geben Versäumnisse zu' nach Soldatentod; reaktive Schadenskontrolle schlägt Dementis, aber der Skandal selbst signalisiert institutionelle Fahrlässigkeit."
+          }
+        },
+        {
+          "title": {
+            "en": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth capabilities",
+            "fr": "Le Japon approuve un budget de défense record de 82,8 milliards de dollars, renforçant drones et capacités furtives",
+            "es": "Japón aprueba un presupuesto de defensa récord de 82.800 millones de dólares, aumentando drones y capacidades furtivas",
+            "de": "Japan genehmigt Rekordrüstungsbudget von 82,8 Milliarden Dollar, verstärkt Drohnen- und Tarnkapazitäten"
+          },
+          "source": "PBS",
+          "date": "Dec 25, 2026",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOT2pIUmRJTEZ3MEVSejlhSGt4QjBkRnNMQWxuQ0locjd0cHFCa0JaeS1RZFZzYy1aYWhWQnJPaWY5OWJRZHJTTVd5d3BVeUVvVGxRNUlLTEdBZG4wMXhmVU9tTU1HdU45OXlnQjhiMS1zNFFoVEpzT3B0dWRxSExSVkVMS0dkQjNRTm85S0xCMFBxLV9WTERQa2kxcXVfc214Wm5HeHpYUEhMTUhIbXd6OE43MVgtZnNGcEdPRVFTN0VvU0NKUm1wZQ?oc=5",
+          "axis": "FUTURE",
+          "impact": 1,
+          "note": {
+            "en": "Record $82.8B defense budget is rational geopolitical hedging, but Japan's debt-to-GDP ratio (264%) demands hard trade-offs; spending sprawl over structural reform.",
+            "fr": "Budget de défense record de 82,8 mds $ est une couverture géopolitique rationnelle, mais le ratio dette-PIB du Japon (264%) exige des arbitrages difficiles ; l'éparpillement budgétaire plutôt que la réforme structurelle.",
+            "es": "Presupuesto de defensa récord de 82.800 M$ es una cobertura geopolítica racional, pero la relación deuda-PIB de Japón (264%) exige compensaciones difíciles; expansión presupuestaria sobre reforma estructural.",
+            "de": "Rekordrüstungsbudget von 82,8 Mrd. $ ist rationale geopolitische Absicherung, aber Japans Schuldenquote (264%) erfordert schwierige Abwägungen; Budgetausweitung statt Strukturreformen."
           }
         },
         {
           "title": {
             "en": "Japan’s new sports policy falls short on protecting athletes from abuse, HRW says",
-            "fr": "La nouvelle politique sportive du Japon ne protège pas assez les athlètes contre les abus, selon HRW",
-            "es": "La nueva política deportiva de Japón se queda corta en proteger atletas del abuso, dice HRW",
-            "de": "Japans neue Sportpolitik schützt Athleten nicht ausreichend vor Missbrauch, sagt HRW"
+            "fr": "La nouvelle politique sportive du Japon ne suffit pas à protéger les athlètes des abus, selon Human Rights Watch",
+            "es": "La nueva política deportiva de Japón se queda corta en proteger a atletas del abuso, dice Human Rights Watch",
+            "de": "Japans neue Sportpolitik schützt Athleten unzureichend vor Missbrauch, sagt Human Rights Watch"
           },
           "source": "Jurist.org",
           "date": "Dec 26, 2026",
@@ -1209,57 +1228,57 @@
           "axis": "PUBLIC",
           "impact": 2,
           "note": {
-            "en": "Sports abuse policy fails athletes; pattern of institutions prioritizing reputation over people's safety.",
-            "fr": "La politique anti-abus sportifs échoue les athlètes ; schéma récurrent où les institutions privilégient leur réputation sur la sécurité des gens.",
-            "es": "Política anti-abuso deportivo falla a los atletas; patrón recurrente donde las instituciones priorizan reputación sobre la seguridad de la gente.",
-            "de": "Sportschutzpolitik versagt die Athleten; wiederkehrendes Muster, bei dem Institutionen Ruf über die Sicherheit von Menschen stellen."
+            "en": "Sports abuse scandal + HRW criticism: institutions capture wins over athlete welfare, repeat beatings suggest impunity culture.",
+            "fr": "Scandale des abus sportifs + critique de Human Rights Watch : les institutions privilégient les victoires sur le bien-être des athlètes, les passages à tabac répétés suggèrent une culture d'impunité.",
+            "es": "Escándalo de abuso deportivo + crítica de Human Rights Watch: las instituciones priorizan victorias sobre bienestar de atletas, palizas repetidas sugieren cultura de impunidad.",
+            "de": "Sportmissbrauchsskandal + Human Rights Watch-Kritik: Institutionen bevorzugen Siege über Athletenwohlfahrt, wiederholte Prügel deuten auf Straflosigkeitskultur hin."
           }
         },
         {
           "title": {
-            "en": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth capabilities",
-            "fr": "Le Japon approuve un budget de défense record de 82,8 milliards de dollars, renforçant les drones et capacités furtives",
-            "es": "Japón aprueba presupuesto de defensa récord de 82.800 millones de dólares, aumentando drones y capacidades furtivas",
-            "de": "Japan genehmigt Rekordverteidigungsbudget von 82,8 Milliarden Dollar, verstärkt Drohnen und Stealth-Fähigkeiten"
+            "en": "Japan’s Education Minister Quits Over Fundraising Scandal",
+            "fr": "Le ministre de l'Éducation du Japon démissionne suite à un scandale de levée de fonds",
+            "es": "El ministro de Educación de Japón renuncia por escándalo de recaudación de fondos",
+            "de": "Japans Bildungsminister tritt wegen Finanzierungsskandal zurück"
           },
-          "source": "PBS",
-          "date": "Dec 25, 2026",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOT2pIUmRJTEZ3MEVSejlhSGt4QjBkRnNMQWxuQ0locjd0cHFCa0JaeS1RZFZzYy1aYWhWQnJPaWY5OWJRZHJTTVd5d3BVeUVvVGxRNUlLTEdBZG4wMXhmVU9tTU1HdU45OXlnQjhiMS1zNFFoVEpzT3B0dWRxSExSVkVMS0dkQjNRTm85S0xCMFBxLV9WTERQa2kxcXVfc214Wm5HeHpYUEhMTUhIbXd6OE43MVgtZnNGcEdPRVFTN0VvU0NKUm1wZQ?oc=5",
+          "source": "Bloomberg.com",
+          "date": "Dec 28, 2026",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQM1dfbHQwenIycHYyOWU3LTM0anZrdHZ6ZXRnX2xDSzF2eW5BSXQwa1JvSE9jNlJzWDVPOWxvWnBMMVNzbXVfbjNSNGstUUQ5bENqTEg5QTZJc2V5T1p3ckxRRFhoM1VxRFc1NWVOby1ENUFqTUZKdEJ5RXpzbHRKNUlEeXlrNGxOQXkzbHJxT2Jfd19XbkdOUG1PRjNRTm5meWU3V0EwQ1l3RVpSaVE?oc=5",
+          "axis": "CRIT",
+          "impact": 2,
+          "note": {
+            "en": "Education minister quits over fundraising scandal; systemic corruption in public trust, not isolated bad actor.",
+            "fr": "Ministre de l'Éducation qui démissionne pour scandale de financement ; corruption systémique de la confiance publique, pas un simple mauvais élément.",
+            "es": "Ministro de Educación que renuncia por escándalo de financiamiento; corrupción sistémica de la confianza pública, no un mal elemento aislado.",
+            "de": "Bildungsminister tritt wegen Finanzierungsskandal zurück; systemische Korruption des öffentlichen Vertrauens, nicht ein isolierter schlechter Akteur."
+          }
+        },
+        {
+          "title": {
+            "en": "Japan eyes record $938 billion budget, limits borrowing on strong tax revenue",
+            "fr": "Le Japon vise un budget record de 938 milliards de dollars, limitant l'emprunt sur les recettes fiscales solides",
+            "es": "Japón aspira a un presupuesto récord de 938.000 millones de dólares, limitando endeudamiento con sólidos ingresos fiscales",
+            "de": "Japan strebt Rekordbudget von 938 Milliarden Dollar an, begrenzt Kreditaufnahme bei starken Steuereinnahmen"
+          },
+          "source": "Reuters",
+          "date": "Dec 23, 2026",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTUpGcGl2eE12TDZ3MXltV1J5VUtzTmZDeFU0LWdvdlc2YkZ2R1hQU1dibjU5czVNRmZkbGo2Y1pkeFlvYWc0Ylhtd1RwWE5aaTVpOFQ5bk90cHZZVXhnR2dTaXRjX2Y0ckFITDRMOTkxc2JIcnNuQl9icmV2UlpTRzhxVF8tT3BXRU1sQ08tVEI1S2x2VVdYNFVvaHQxTGhSYWVHV3JQS0hoMXVXUHVMM0wtdDZPQQ?oc=5",
           "axis": "FUTURE",
           "impact": -2,
           "note": {
-            "en": "Record defense budget with strategic modernization (drones, stealth) is long-term rational planning, even if controversial.",
-            "fr": "Un budget de défense record avec modernisation stratégique (drones, furtivité) représente une planification rationnelle à long terme, même si controversée.",
-            "es": "Presupuesto de defensa récord con modernización estratégica (drones, sigilo) es planificación racional a largo plazo, aunque controversial.",
-            "de": "Rekordverteidigungsbudget mit strategischer Modernisierung (Drohnen, Stealth) ist langfristig rationale Planung, auch wenn umstritten."
-          }
-        },
-        {
-          "title": {
-            "en": "Japan to keep annual government bond sales steady at $1 trillion in next fiscal year, document shows",
-            "fr": "Le Japon maintient les ventes annuelles d'obligations d'État stables à 1 billion de dollars l'année budgétaire prochaine, selon un document",
-            "es": "Japón mantiene ventas anuales de bonos del gobierno estables en 1 billón de dólares para el próximo año fiscal, según documento",
-            "de": "Japan hält jährliche Staatsanleiheverkäufe stabil bei 1 Billion Dollar im nächsten Fiskaljahr, Dokument zeigt"
-          },
-          "source": "CNBC",
-          "date": "Dec 24, 2026",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZERRUlRLQlFCdERRSEdGR2I2Tm1NQW1mNU1Pa05pSmRwa1UxWG82R2NubTAwd0JJbUJRQ0xyckRIdVF3RWs0c3poNGFPSzNQajBIbjM4N0p4U081Si1vWFNjM19kZ090d0lTVU5qMERlQkJGdjViRlF1a1N1dzI5ZDQyX2M0TTRTZFhOWmNBRndzZzU2b2NiSUt2cFZUa2pjanQxY09GVFozVkEyUjFkUEVUcXN5S2hkZkcxUWFxNlU1YjV2cjVWRkU1QmRQSUd20gHWAUFVX3lxTE91RzdRbEhhMEtSSG9wcXlESnRzR29CdUtIU1hjLVhBUF9OMWRuUEpJNWd5QnFBUExuc1VVQnZ0N2lsZDFYS05faTlqRHNNSVBZb0h4S3lRTFl3R1k0Yi1TSnRJY1VBNHpiZzVUa2x4S3psdHpHa3R2UHRUNGhtVFplUUZycE1zd0pxUzRJdDZWdGwyRVUzbjN6YVZJVFZZN3ZKQVV2LTRMV3g5amNzUWZwWkJMM0R4aVZWWmE1blNqX243V1NEN2QwT2V6UVJxWHBabWdHQ0E?oc=5",
-          "axis": "FUTURE",
-          "impact": -1,
-          "note": {
-            "en": "Steady bond sales signal fiscal discipline and predictable macro management in a complex environment.",
-            "fr": "Les ventes d'obligations stables signalent une discipline fiscale et une gestion macroéconomique prévisible dans un environnement complexe.",
-            "es": "Ventas de bonos estables señalan disciplina fiscal y gestión macroeconómica predecible en un entorno complejo.",
-            "de": "Stabile Anleiheverkäufe signalisieren Haushaltsdisziplin und vorhersehbares Makromanagement in einem komplexen Umfeld."
+            "en": "Record $938B budget with *constrained* borrowing on strong tax revenue: competent fiscal planning and revenue-raising beats perpetual debt spiral.",
+            "fr": "Budget record de 938 mds $ avec emprunt *maîtrisé* grâce aux solides recettes fiscales : une planification budgétaire compétente et la mobilisation de revenus battent la spirale d'endettement perpétuel.",
+            "es": "Presupuesto récord de 938.000 M$ con endeudamiento *restringido* sobre sólidos ingresos fiscales: una planificación fiscal competente y recaudación de ingresos vence la espiral de deuda perpetua.",
+            "de": "Rekordbudget von 938 Mrd. $ mit *begrenzter* Kreditaufnahme bei starken Steuereinnahmen: kompetente Finanzplanung und Einnahmeerhöhung schlagen die ewige Schuldenspirale."
           }
         }
       ],
       "axes": {
         "SCI": 3,
         "SPECTACLE": 100,
-        "PUBLIC": 53,
+        "PUBLIC": 55,
         "KNOW": 3,
-        "CRIT": 65,
+        "CRIT": 67,
         "FUTURE": 0
       }
     },
@@ -1268,47 +1287,28 @@
       "name": "Canada",
       "flag": "🇨🇦",
       "continent": "North America",
-      "score": 40,
-      "trend": 0,
-      "gdp_adjusted": 38,
+      "score": 41,
+      "trend": 1,
+      "gdp_adjusted": 39,
       "headline": {
-        "en": "Canada pivots to oil while cyberattacks spike; PM Carney plays statesman theater.",
-        "fr": "Le Canada bascule vers le pétrole tandis que les cyberattaques explosent ; la PM Carney joue au théâtre diplomatique.",
-        "es": "Canadá pivota hacia el petróleo mientras los ciberataques se disparan; la PM Carney juega al teatro diplomático.",
-        "de": "Kanada schwenkt auf Öl um, während Cyberangriffe in die Höhe schnellen; PM Carney spielt Diplomatie-Theater."
+        "en": "Canada tells citizens to hoard cash as cyberattacks surge: governance via panic.",
+        "fr": "Le Canada exhorte ses citoyens à faire des réserves de liquide : la gouvernance par la panique.",
+        "es": "Canadá insta a ciudadanos a acumular efectivo mientras los ciberataques se disparan: gobernanza mediante el pánico.",
+        "de": "Kanada fordert Bürger auf, Bargeld zu horten, während Cyberangriffe zunehmen: Regierungsführung durch Panik."
       },
       "why": {
-        "en": "Energy expansion and trade-deal theatrics mask institutional fragility: banks tell citizens to hoard cash as hackers run wild.",
-        "fr": "L'expansion énergétique et le cirque des accords commerciaux masquent la fragilité institutionnelle : les banques ordonnent aux citoyens de thésauriser tandis que les hackers font la fête.",
-        "es": "La expansión energética y el circo de los acuerdos comerciales enmascaran la fragilidad institucional: los bancos ordenan a los ciudadanos atesorar mientras los hackers se divierten.",
-        "de": "Energieexpansion und Handelsdeal-Zirkus verschleiern institutionelle Fragilität: Banken befehlen Bürgern, Bargeld zu horten, während Hacker ungestört agieren."
+        "en": "When infrastructure fails, telling people to withdraw money isn't a plan, it's an admission one doesn't exist.",
+        "fr": "Quand les infrastructures s'effondrent, dire aux gens de retirer leur argent n'est pas un plan, c'est l'aveu qu'on n'en a pas.",
+        "es": "Cuando la infraestructura colapsa, decirle a la gente que retire dinero no es un plan, es admitir que no hay ninguno.",
+        "de": "Wenn die Infrastruktur zusammenbricht, Menschen zum Geldabheben aufzufordern ist kein Plan, es ist das Eingeständnis, dass es keinen gibt."
       },
       "articles": [
         {
           "title": {
-            "en": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
-            "fr": "L'oléoduc du Pacifique prouvera au monde que le Canada est ouvert aux affaires, affirme la ministre de l'Énergie à la BBC",
-            "es": "El oleoducto del Pacífico demostrará al mundo que Canadá está abierto para negocios, dice la ministra de Energía a la BBC",
-            "de": "Die Pazifik-Ölpipeline zeigt der Welt, dass Kanada geschäftsfreundlich ist, sagt Energieministerin zur BBC"
-          },
-          "source": "BBC",
-          "date": "Dec 21, 2026",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uVTVjbGFfb3dfM0Ntb3ZIVWdLYTVhSzFKSHlkWlZXVnZfUzl0T3FBSTZMNldIR01UdWRJTWFlNlZLUzlMZm43a1JxS3c5VElDb2MwSEVjcVBlMjg?oc=5",
-          "axis": "FUTURE",
-          "impact": 2,
-          "note": {
-            "en": "Oil pipeline as economic savior signals short-termism over climate reality and energy transition.",
-            "fr": "L'oléoduc comme sauveur économique signale le court-termisme face à la réalité climatique et la transition énergétique.",
-            "es": "El oleoducto como salvador económico señala el corto placismo frente a la realidad climática y la transición energética.",
-            "de": "Die Pipeline als wirtschaftlicher Retter signalisiert Kurzsichtigkeit gegenüber Klimarealität und Energiewende."
-          }
-        },
-        {
-          "title": {
             "en": "As cyberattacks rise in Canada, government tells bank consumers to hold cash",
             "fr": "Avec la montée des cyberattaques au Canada, le gouvernement dit aux consommateurs bancaires de garder du liquide",
-            "es": "Con los ciberataques en alza en Canadá, el gobierno dice a los consumidores bancarios que mantengan efectivo",
-            "de": "Bei steigenden Cyberangriffen in Kanada fordert die Regierung Bankkunden auf, Bargeld zu horten"
+            "es": "Ante aumento de ciberataques en Canadá, el gobierno pide a consumidores bancarios que mantengan efectivo",
+            "de": "Bei zunehmenden Cyberangriffen in Kanada fordert die Regierung Bankenkunden auf, Bargeld zu halten"
           },
           "source": "South China Morning Post",
           "date": "Dec 23, 2026",
@@ -1316,58 +1316,77 @@
           "axis": "PUBLIC",
           "impact": 3,
           "note": {
-            "en": "Government's cyberattack response, tell consumers to hold cash, abandons institutional confidence and shifts risk to individuals.",
-            "fr": "La réponse gouvernementale aux cyberattaques, dire aux consommateurs de garder du liquide, abandonne la confiance institutionnelle et transfère le risque aux individus.",
-            "es": "La respuesta gubernamental a los ciberataques, decir a los consumidores que mantengan efectivo, abandona la confianza institucional y transfiere el riesgo a los individuos.",
-            "de": "Regierungsantwort auf Cyberangriffe, Bürgern sagen, Bargeld zu horten, zerstört institutionelles Vertrauen und schiebt Risiken auf Einzelne ab."
+            "en": "Banking system under cyberattack; government response is populist theater (hoard cash) instead of securing systems.",
+            "fr": "Système bancaire sous cyberattaque ; la réponse gouvernementale est du théâtre populiste (faire des réserves) au lieu de sécuriser les systèmes.",
+            "es": "Sistema bancario bajo ciberataque ; la respuesta gubernamental es teatro populista (acumular efectivo) en lugar de asegurar sistemas.",
+            "de": "Bankensystem unter Cyberangriff; die Regierungsreaktion ist populistisches Theater (Bargeld horten) statt Systeme zu sichern."
           }
         },
         {
           "title": {
-            "en": "2026, the year Canada's prime minister earned international stardom",
-            "fr": "2026, l'année où la PM du Canada s'est taillé une célébrité internationale",
-            "es": "2026, el año en que la PM de Canadá se convirtió en estrella internacional",
-            "de": "2026, das Jahr, in dem Kanadas Premierministerin internationaler Star wurde"
+            "en": "Government of Canada invests $45M for mining innovation",
+            "fr": "Le Gouvernement du Canada investit 45M$ pour l'innovation minière",
+            "es": "Gobierno de Canadá invierte 45M$ en innovación minera",
+            "de": "Regierung von Kanada investiert 45M$ in Bergbau-Innovation"
           },
-          "source": "Le Monde.fr",
-          "date": "Dec 24, 2026",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaGUwR1VWQmxDbmVzcEROM2EySE53R3l5UE05bk5JSHRCZHgtZWQyRG9ncmVjcWJPenRwaEtyTU1QZFR0SzhMejg4Yzl5N19uYWJPUXFQdjVYUEFYTHI3RDEwVGdMeG13Ul9PUVFmSVJrZWZjQzRuTTctWFpHUm9UUXBwaFB4U3c5TzY4LWZKZ3liMEtnQW56YnlnYzBpYWtkWGRFQ3RkVVowcTVudEUtTzZFS3Z3NUJhVkFYRnV1VmFmdDBnOTVCU0xBNlNBSnZVWV9VdGRUSXBOanYyLWwwTmU0Qkg3eFhkZVpxZA?oc=5",
+          "source": "constructconnect.com",
+          "date": "Dec 28, 2026",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX194T2pzSUNzd2hUVzR6MmtsU19janFST1l3clVFLUJuOHV6Yl8zUHYtbnpoUGlIaU40MERITmg1amtDSkFXei04RmM4QV9NbG5hWF9vR01DaE9VejQyY2JIaS14OThrVVdyZFhEdUxjOW00OV94NmJJRGRTU3pmcnFJRlQwa1pTZnU4ZmZid1o1b2RYdjN2NzhTQXpMZEEyZkxMWXJfYTMydTdOUklzMFBtOVJyeG8?oc=5",
+          "axis": "FUTURE",
+          "impact": -2,
+          "note": {
+            "en": "$45M mining innovation investment shows forward-looking industrial policy, rare bright spot.",
+            "fr": "L'investissement de 45M$ en innovation minière montre une politique industrielle avant-gardiste, rare moment de lucidité.",
+            "es": "La inversión de 45M$ en innovación minera muestra política industrial progresista, rara joya en medio del caos.",
+            "de": "Die 45M$-Investition in Bergbau-Innovation zeigt vorausschauende Industriepolitik, ein seltener Hoffnungsschimmer."
+          }
+        },
+        {
+          "title": {
+            "en": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+            "fr": "Trump pourrait augmenter les tarifs sur les véhicules et pièces automobiles canadiens à 50% le 1er janvier",
+            "es": "Trump podría aumentar aranceles en vehículos y autopartes canadienses al 50% el 1 de enero",
+            "de": "Trump könnte Zölle auf kanadische Fahrzeuge und Autoteile zum 1. Januar auf 50% erhöhen"
+          },
+          "source": "CNBC",
+          "date": "Dec 28, 2026",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hS1owS1Q3VkotdGJ6TXA4bzlIVEhsaEpoWnBoSEVlX1Y2YmU2VVBqMHFZMXJTYnRtUnlNX0I4RE1aZzUzRVZDYkdCUTh4dmgwN3VjekN3WGVrSTBlWjRjczdRYklVa21RRmtwNEt4Nk1ka1psczhF0gF8QVVfeXFMTWZRV3BKNEhRM0U5MmkwUWxFMksyTnJLWmlocTVNMUdBUk9QbzFGendkNWNYRmNXWU1tYlUyMkYxbmJCR3h3azk3SmJaQms2aEhqOElUcFZ0OUFIdXE5THlFd1ZXeExrZWtoWnlheGhEd3NZNDltc2pFd1hocQ?oc=5",
           "axis": "SPECTACLE",
           "impact": 2,
           "note": {
-            "en": "PM earning 'international stardom' by 2026 reeks of image-first governance over unglamorous competence.",
-            "fr": "Une PM accédant à la 'célébrité internationale' en 2026 pue la gouvernance centrée sur l'image plutôt que sur une compétence sans glamour.",
-            "es": "Una PM alcanzando 'estrella internacional' para 2026 apesta a gobernanza obsesionada con la imagen sobre competencia sin brillo.",
-            "de": "Eine PM, die bis 2026 'internationaler Star' wird, riecht nach imagebesessener Governance statt nach unglanzvoller Kompetenz."
+            "en": "Trade war panic dominates coverage; actual governance competence (or lack thereof) invisible beneath tariff theater.",
+            "fr": "La panique commerciale domine la couverture ; la compétence gouvernementale réelle (ou son absence) disparaît sous le théâtre tarifaire.",
+            "es": "El pánico comercial domina la cobertura; la competencia gubernamental real (o su ausencia) desaparece bajo el teatro arancelario.",
+            "de": "Handelskriegs-Hysterie dominiert die Berichterstattung; echte Regierungskompetenz (oder deren Fehlen) verschwindet unter Zoll-Theater."
           }
         },
         {
           "title": {
-            "en": "Thousands protest Canada PM's controversial major projects bill",
-            "fr": "Des milliers de Canadiens protestent contre le controversé projet de loi du gouvernement sur les grands projets",
-            "es": "Miles de canadienses protestan contra el controvertido proyecto de ley de grandes proyectos de la PM",
-            "de": "Tausende protestieren gegen Kanadas kontroversen Großprojekte-Gesetzesentwurf"
+            "en": "Science Talk: Prioritizing Risks to Canada's Freshwater Security",
+            "fr": "Science Talk : Prioriser les risques à la sécurité de l'eau douce canadienne",
+            "es": "Science Talk: Priorizando Riesgos a la Seguridad del Agua Dulce de Canadá",
+            "de": "Science Talk: Risiken für Kanadas Süßwassersicherheit priorisieren"
           },
-          "source": "AFP.com",
+          "source": "UNU | United Nations University",
           "date": "Dec 21, 2026",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE52N19zOTU4RlV3ZzJqdExDVjFtYWpmSEtfYlhOS1RWbnUzOGlvSTFyQlI4QkZ0X0FEb3VzSy1lYzdPWkdZVVBlaTJyYw?oc=5",
-          "axis": "CRIT",
-          "impact": -2,
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdkNET0x2R0RwcUdoOXZuSDBvNmNnb0w3Z3RnaXNwdTNzZUlSX0FlbWVfM0pDZC10RklOLWl1ajB5OWFOV0h5Q2lxMXh3Wk9SOERxVUFsX2FrRjFtcDhBNE44SDNLS0xiZlRqQUU0UWp1UUhYN3R1bVAyQ1A0RzRfLWlmVlNreERfajJfOXI4TUk?oc=5",
+          "axis": "FUTURE",
+          "impact": -1,
           "note": {
-            "en": "Mass protests over major projects bill show free dissent still alive and institutional checks functioning.",
-            "fr": "Les protestations massives contre le projet de loi sur les grands projets montrent que la libre dissidence existe encore et que les contrepoids institutionnels fonctionnent.",
-            "es": "Las protestas masivas contra el proyecto de ley de grandes proyectos demuestran que el disenso sigue vivo e intactos los controles institucionales.",
-            "de": "Massenproteste gegen den Großprojekte-Gesetzesentwurf zeigen: Freie Meinungsäußerung lebt noch, und institutionelle Kontrollen funktionieren."
+            "en": "Freshwater security dialogue suggests long-term environmental thinking, though rhetorical without visible policy teeth.",
+            "fr": "Le dialogue sur la sécurité hydrique suggère une réflexion environnementale à long terme, quoique rhétorique sans morsure politique visible.",
+            "es": "El diálogo sobre seguridad hídrica sugiere pensamiento ambiental a largo plazo, aunque retórica sin colmillos políticos visibles.",
+            "de": "Der Süßwassersicherheits-Dialog deutet auf langfristiges Umweltdenken hin, wirkt aber eher als Rhetorik ohne sichtbare politische Substanz."
           }
         }
       ],
       "axes": {
         "SCI": 0,
-        "SPECTACLE": 88,
-        "PUBLIC": 16,
+        "SPECTACLE": 90,
+        "PUBLIC": 19,
         "KNOW": 0,
         "CRIT": 7,
-        "FUTURE": 11
+        "FUTURE": 8
       }
     },
     {
@@ -1483,76 +1502,76 @@
       "flag": "🇫🇮",
       "continent": "Europe",
       "score": 40,
-      "trend": -1,
+      "trend": 0,
       "gdp_adjusted": 38,
       "headline": {
-        "en": "Finland calmly identifies Russian missile threat with competent, measured analysis.",
-        "fr": "La Finlande identifie calmement la menace de missile russe avec une analyse compétente et mesurée.",
-        "es": "Finlandia identifica tranquilamente la amenaza de misil ruso con análisis competente y medido.",
-        "de": "Finnland identifiziert gelassen russische Rakethenbedrohung mit kompetenter, gemessener Analyse."
+        "en": "Finland shoots down Russian missile, handles crisis with competence and restraint.",
+        "fr": "La Finlande abat un missile russe, gère la crise avec compétence et retenue.",
+        "es": "Finlandia derriba misil ruso, gestiona la crisis con competencia y mesura.",
+        "de": "Finnland schießt russische Rakete ab, bewältigt Krise mit Kompetenz und Zurückhaltung."
       },
       "why": {
-        "en": "In a region bristling with tension, Finland's government did the boring, professional thing: detected a violation, shot it down, investigated thoroughly, and communicated without hysteria, the opposite of Idiocracy.",
-        "fr": "Dans une région tendue à craquer, le gouvernement finlandais a fait l'ennuyeux truc professionnel : détecté une violation, abattu l'engin, enquêté sérieusement, et communiqué sans hystérie, l'inverse de l'Idiocracy.",
-        "es": "En una región cargada de tensión, el gobierno finlandés hizo lo aburrido y profesional: detectó una violación, derribó el objeto, investigó a fondo, y comunicó sin histeria, lo opuesto a la Idiocracy.",
-        "de": "In einer Spannungen sprühenden Region tat die finnische Regierung das Langweilige, Professionelle: Verstoß erkannt, Objekt abgeschossen, gründlich ermittelt, kommuniziert ohne Hysterie, das Gegenteil von Idiocracy."
+        "en": "In a tense moment, Finland's president communicated clearly with evidence, avoided hysteria, and even spoke directly with Putin, the opposite of the Idiocracy playbook.",
+        "fr": "Dans un moment de tension, le président finlandais a communiqué clairement en s'appuyant sur des faits, a évité l'hystérie, et a même parlé directement avec Poutine, l'exact opposé du manuel de l'Idiocracy.",
+        "es": "En un momento de tensión, el presidente finlandés se comunicó claramente con evidencia, evitó la histeria, e incluso habló directamente con Putin, lo opuesto al manual de Idiocracy.",
+        "de": "In einem angespannten Moment kommunizierte Finnlands Präsident klar mit Fakten, vermied Hysterie und sprach sogar direkt mit Putin, das Gegenteil des Idiocracy-Handbuchs."
       },
       "articles": [
         {
           "title": {
-            "en": "Finnish President Says Object Shot Down in Airspace 'Highly Likely' to Be Russian Missile",
-            "fr": "Le président finlandais déclare que l'objet abattu dans l'espace aérien est « très probablement » un missile russe",
-            "es": "Presidente finlandés dice que objeto derribado en espacio aéreo es 'muy probablemente' un misil ruso",
-            "de": "Finnischer Präsident erklärt abgeschossenes Objekt im Luftraum für « sehr wahrscheinlich » russische Rakete"
+            "en": "Finnish president says downed object was likely a Russian cruise missile",
+            "fr": "Le président finlandais déclare que l'objet abattu était probablement un missile de croisière russe",
+            "es": "Presidente finlandés dice que objeto derribado era probablemente un misil de crucero ruso",
+            "de": "Finnischer Präsident erklärt abgeschossenes Objekt wahrscheinlich als russische Marineflugkörper"
           },
-          "source": "Time Magazine",
+          "source": "AP News",
           "date": "Dec 25, 2026",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95Q3NMaENTVmplNFR3QnRDNFMtanZISDREaF9NU3B0NkhzZWd6aUUwaGpsaEViLVJyaDlEY2VCTnRTWkpzT3BKYV9zTUpmNHFJc3NNdUUtVmJCbzU3ZHBCdlhOMGZUdFRfLTVz?oc=5",
-          "axis": "CRIT",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnUtVWFuX0NueGllZlluVmNpZ1VoZ19uQkVYVXBSMnRYSnNRTVVEajJOU3dqV2NTVUw3SVVfUWFOQWNtbk9RVHBTTUJkSXNIMG5CR3lKNzE0THltaFpSdElyQVU2d24xUjFBYVFMaTlLckY0Zk15UWxaUTVJaG4wbzFFbFhVaWdDRG9BYzNfOWxVMFI1TmVzUVVmNA?oc=5",
+          "axis": "SCI",
           "impact": -2,
           "note": {
-            "en": "President's measured, evidence-based statement ('highly likely,' not 'definitely') shows epistemic humility and media literacy, admitting uncertainty is not weakness, it's competence.",
-            "fr": "La déclaration mesurée et fondée sur des preuves du président (« très probablement », non « certainement ») montre l'humilité épistémique et la maîtrise médiatique, admettre l'incertitude n'est pas une faiblesse, c'est de la compétence.",
-            "es": "La declaración medida y basada en evidencia del presidente (« muy probablemente », no « definitivamente ») muestra humildad epistémica y alfabetización mediática, admitir incertidumbre no es debilidad, es competencia.",
-            "de": "Des Präsidenten gemessene, faktengestützte Aussage (« sehr wahrscheinlich », nicht « definitiv ») zeigt erkenntnistheoretische Demut und Medienkompetenz, Unsicherheit zugeben ist keine Schwäche, sondern Kompetenz."
+            "en": "President Stubb reports findings based on evidence ('likely,' not conjecture); transparent uncertainty builds trust in institutions.",
+            "fr": "Le président Stubb rapporte ses conclusions sur la base de preuves (« probablement », non des conjectures) ; la transparence sur l'incertitude renforce la confiance dans les institutions.",
+            "es": "El presidente Stubb reporta hallazgos basados en evidencia (« probablemente », no conjeturas); la transparencia sobre la incertidumbre genera confianza en las instituciones.",
+            "de": "Präsident Stubb berichtet Erkenntnisse auf Basis von Beweisen (« wahrscheinlich », nicht Spekulationen); Transparenz über Unsicherheit stärkt das Vertrauen in Institutionen."
           }
         },
         {
           "title": {
-            "en": "Stubb: Missile shot down over Finland was most likely Russian, no evidence of deliberate attack",
-            "fr": "Stubb : le missile abattu au-dessus de la Finlande était très probablement russe, aucune preuve d'attaque délibérée",
-            "es": "Stubb: Misil derribado sobre Finlandia era muy probablemente ruso, sin evidencia de ataque deliberado",
-            "de": "Stubb: Über Finnland abgeschossene Rakete war sehr wahrscheinlich russisch, keine Hinweise auf gezielten Angriff"
+            "en": "President Stubb in telephone conversation with President Putin",
+            "fr": "Le président Stubb en conversation téléphonique avec le président Poutine",
+            "es": "Presidente Stubb en conversación telefónica con el presidente Putin",
+            "de": "Präsident Stubb in Telefongespräch mit Präsident Putin"
           },
-          "source": "Helsinki Times",
-          "date": "Dec 25, 2026",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNX3lpLUFjcktBeWJ0eHhLTENNTEg4NE5PamIyMFNJNDF4RFNIQUJZeFFiMTEwZnlkME5vMWVVbEd3a0NBd2JLcm9iS0hDNVZ2YjBxS2RxNklOR0xWaXhpQ0VnSnZRWkpPOWV6eWlvRXFBQ2puS0c1YlBQUV9tWjY1ZUFlU0dOcGRyNmNlMjlUNGZTZjE2WmNIX0hhdEZZNGJLdndYS21jOThIUHhHNDJvRlNwTXZBSzQwWGVoaDV2Tm55Z2g2b2hvc2NQQUtxMDNiaU82UUZlQUk5WVpxMnN2dnQtcmlyWVBNcV95WWR0U2tBcnZ1Qzk0?oc=5",
-          "axis": "SPECTACLE",
+          "source": "www.presidentti.fi",
+          "date": "Dec 28, 2026",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdVliWFhpWUpIT1VZREJMcHl4czgzYVN1LXltYldCbXlrZk5sc1ppNW5rX1lDTTRoOVJUUzVlcnVINHRoOS15MFdHc3lMaG1BT2JBSDdpNTQySkZuSlloY0NaYkRTelh0R19LVE4xNHN4M3U1Y1RYdzIzTmRpTW15blRmWVZqcG9mT3BjOFFKSzdJc0xJckxvdA?oc=5",
+          "axis": "CRIT",
           "impact": -3,
           "note": {
-            "en": "Official explicitly rules out 'deliberate attack' narrative; resists inflaming spectacle, sticks to facts, governance by adult, not rage-bait.",
-            "fr": "Le responsable rejette explicitement la narration « attaque délibérée » ; résiste à l'inflation du spectacle, s'en tient aux faits, gouvernance d'adulte, pas de pâture à outrages.",
-            "es": "El funcionario rechaza explícitamente la narrativa de « ataque deliberado »; resiste inflar el espectáculo, se apega a los hechos, gobernanza de adultos, no carnaza para la indignación.",
-            "de": "Beamter lehnt Erzählung eines « gezielten Angriffs » explizit ab; widersteht der Aufblasung des Spektakels, bleibt bei den Fakten, Regierungsführung durch Erwachsene, nicht Empörungsfutter."
+            "en": "Direct diplomatic communication with adversary despite crisis, skepticism and dialogue over chest-thumping or propaganda escalation.",
+            "fr": "Communication diplomatique directe avec l'adversaire malgré la crise, le scepticisme et le dialogue plutôt que du bluff ou une escalade propagandiste.",
+            "es": "Comunicación diplomática directa con el adversario a pesar de la crisis, escepticismo y diálogo en lugar de fanfarronadas o escalada propagandística.",
+            "de": "Direkte diplomatische Kommunikation mit dem Gegner trotz Krise, Skepsis und Dialog statt Großmäuligkeit oder Propagandaeskalation."
           }
         },
         {
           "title": {
-            "en": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-            "fr": "La Finlande accuse la Russie d'une nouvelle violation d'espace aérien, quelques jours après avoir abattu un missile suspecté",
-            "es": "Finlandia acusa a Rusia de nueva violación de espacio aéreo, días después de derribar misil sospechoso",
-            "de": "Finnland wirft Russland neue Luftraumverletzung vor, Tage nach Abschuss verdächtiger Rakete"
+            "en": "Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland",
+            "fr": "Poutine blâme une « défaillance », accepte la « responsabilité » de l'incursion du missile russe en Finlande",
+            "es": "Putin culpa a « malfuncionamiento », acepta « responsabilidad » por incursión de misil ruso en Finlandia",
+            "de": "Putin macht « Fehlfunktion » verantwortlich, übernimmt « Verantwortung » für russischen Raketenüberflug über Finnland"
           },
-          "source": "BBC",
-          "date": "Dec 26, 2026",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rQ0hJRGdMWHRXRG9WNUcxdmE3UWMxbTE0b3lLQllfOWlYQzlRSmdKMXFRVndiUDhyRHotc1FpU2lSNkRhazZydERXU1R5UDZ0Wi12UW5teG9zYW8?oc=5",
-          "axis": "PUBLIC",
+          "source": "France 24",
+          "date": "Dec 28, 2026",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVlV4Sy1rMl9qZXFkT1Q5NjZUcEZGZlZvU05HbkF1ZkFqZ3FmZ0ZoVGNnUHo3bTJfNFBNYU5HTGF1bVhhdXZNT1hmTGRqY2ZDRlFEZjdZalJvdnZvdzRqd3p2U3U4Y2JzeWlRTXdRZVloZ193am1RUHV0Ump6ZHVrb3ktZjdFT0FBdTAwOWlacWl6V3l6aHVwaGhOaXc3VEM0bHBTMGVNMUU0OUstMGNNVmY5ZHFkaW5xWGZ3Yi1OdW5mTXl1?oc=5",
+          "axis": "SPECTACLE",
           "impact": -1,
           "note": {
-            "en": "Quick, transparent public communication on sovereign airspace violation shows institutions protecting citizens and informing them, not hiding or spinning.",
-            "fr": "Une communication publique rapide et transparente sur la violation de l'espace aérien souverain montre des institutions protégeant les citoyens et les informant, non cachant ou manipulant.",
-            "es": "Comunicación pública rápida y transparente sobre violación de espacio aéreo soberano muestra instituciones protegiendo e informando a ciudadanos, no ocultando o manipulando.",
-            "de": "Schnelle, transparente öffentliche Mitteilung über Verletzung des Luftraums zeigt Institutionen, die Bürger schützen und informieren, nicht verstecken oder manipulieren."
+            "en": "Putin admits fault without theater; Finland's calm, fact-based response starves the spectacle cycle of oxygen.",
+            "fr": "Poutine reconnaît sa faute sans théâtre ; la réponse calme et factuelle de la Finlande prive le cycle du spectacle de son oxygène.",
+            "es": "Putin admite su falta sin teatro; la respuesta serena y basada en hechos de Finlandia le quita oxígeno al ciclo del espectáculo.",
+            "de": "Putin gibt Fehler ohne Theater zu; Finnlands ruhige, faktengestützte Reaktion entzieht dem Spektakel-Zyklus den Sauerstoff."
           }
         }
       ],
@@ -1567,10 +1586,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-09-27",
-      "world": 64
-    },
     {
       "date": "2026-09-28",
       "world": 64
@@ -1925,6 +1940,10 @@
     },
     {
       "date": "2026-12-27",
+      "world": 65
+    },
+    {
+      "date": "2026-12-28",
       "world": 65
     }
   ]
